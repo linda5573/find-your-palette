@@ -8,7 +8,8 @@ const movements = [
     story: ["myths", "power", "community"], material: ["stone", "tempera"], process: ["precise", "decorative"],
     learning: ["look", "read", "visit"], notice: "Look at the Nefertiti bust’s long neck, high crown, and eyes: one is inlaid while the other was left unfinished. Compare the smooth stone face with the detailed crown.",
     materials: "Painted limestone, carved stone, gold, and precious inlays.",
-    resource: "https://smarthistory.org/ancient-egypt/"
+    movementTip: "Across Egyptian art, look for a consistent visual code: profile heads and legs beside front-facing eyes and shoulders, with a figure’s size often signaling status rather than distance.",
+    resource: { title: "Khan Academy · Ancient Egypt", url: "https://www.khanacademy.org/humanities/ancient-art-civilizations/ancient-near-east1/ancient-egypt-art/a/ancient-egypt-an-introduction", description: "A clear introduction to Egyptian art, beliefs, tombs, and the visual conventions that help explain why figures look the way they do." }
   },
   {
     id: "ancient-greek", name: "Ancient Greek art", period: "c. 900–31 BCE", region: "Mediterranean",
@@ -19,7 +20,8 @@ const movements = [
     story: ["myths", "daily", "community"], material: ["stone", "tempera"], process: ["precise", "monumental"],
     learning: ["look", "read", "visit"], notice: "In the Discobolus, trace the arc from the athlete’s lowered hand through his shoulder to the raised arm. Notice how the twist makes a still marble figure feel ready to move.",
     materials: "Marble, bronze, terracotta, and painted pottery.",
-    resource: "https://smarthistory.org/ancient-greece/"
+    movementTip: "Across Greek art, compare how artists render the body and movement over time—from patterned pottery scenes to carefully balanced sculptures. Identify the subject before judging its idealized proportions.",
+    resource: { title: "Smarthistory · Ancient Greek art", url: "https://smarthistory.org/ancient-greek-art-an-introduction/", description: "A beginner-friendly overview of Greek pottery, temples, and sculpture, with images that show how artistic styles changed over time." }
   },
   {
     id: "roman", name: "Roman art", period: "c. 500 BCE–476 CE", region: "Roman Empire",
@@ -30,7 +32,8 @@ const movements = [
     story: ["daily", "power", "community"], material: ["stone", "mixed"], process: ["precise", "layered"],
     learning: ["look", "read", "visit"], notice: "In the Alexander Mosaic, follow the spears and horses toward the two central faces. Then look for tiny tesserae that form reflected light, dust, and armor.",
     materials: "Stone and glass mosaic, marble, fresco, and bronze.",
-    resource: "https://smarthistory.org/ancient-rome/"
+    movementTip: "Across Roman art, notice how images worked in public and private life: compare lifelike portraits and domestic mosaics with monuments built to communicate civic power.",
+    resource: { title: "Smarthistory · Ancient Roman art", url: "https://smarthistory.org/roman-art-an-introduction/", description: "An illustrated introduction to Roman portraiture, architecture, mosaics, and the ways art shaped everyday and public life." }
   },
   {
     id: "byzantine", name: "Byzantine art", period: "c. 330–1453", region: "Eastern Mediterranean",
@@ -41,7 +44,8 @@ const movements = [
     story: ["myths", "power", "community"], material: ["tempera", "mixed"], process: ["decorative", "precise"],
     learning: ["look", "read", "visit"], notice: "In Theodora’s San Vitale mosaic, compare the halo and purple robe with the attendants’ patterned hems. Follow the feet: the figures appear to stand on a narrow strip of ground.",
     materials: "Glass and gold tesserae, tempera, wood panels, and carved ivory.",
-    resource: "https://smarthistory.org/byzantine-art/"
+    movementTip: "Across Byzantine art, look for frontal figures, halos, gold grounds, and repeated gestures. Ask how an icon or mosaic guides worship and attention, not just how naturally it depicts a body.",
+    resource: { title: "The Met · Byzantine art and empire", url: "https://www.metmuseum.org/toah/hd/byru/hd_byru.htm", description: "The Met’s scholarly, illustrated overview links Byzantine art to the empire’s history, religious life, and decorative traditions." }
   },
   {
     id: "gothic", name: "Gothic art", period: "c. 1140–1500", region: "Europe",
@@ -52,7 +56,8 @@ const movements = [
     story: ["myths", "community", "power"], material: ["mixed", "stone"], process: ["decorative", "monumental"],
     learning: ["look", "read", "visit"], notice: "Look for the lead lines that divide the Chartres glass into small colored panels. Find a red or blue scene, then notice how daylight changes its color and brightness.",
     materials: "Stained glass, stone, wood, gold leaf, and tempera.",
-    resource: "https://smarthistory.org/gothic-art/"
+    movementTip: "Across Gothic art, look up and outward: pointed arches, ribs, and stained glass work together. In sculpture and painting, watch sacred figures become more expressive and connected to viewers.",
+    resource: { title: "Smarthistory · Gothic architecture", url: "https://smarthistory.org/gothic-architecture-an-introduction/", description: "An illustrated guide to Gothic architecture that explains how pointed arches, rib vaults, and stained glass transform a church interior." }
   },
   {
     id: "renaissance", name: "Renaissance", period: "c. 1400–1600", region: "Europe",
@@ -63,7 +68,8 @@ const movements = [
     story: ["myths", "power", "daily"], material: ["tempera", "oil"], process: ["precise", "decorative"],
     learning: ["look", "read", "watch", "visit"], notice: "In Botticelli’s Birth of Venus, follow the curving shoreline and the windblown hair toward Venus. Compare the delicate outlines with the shallow, flattened space behind her.",
     materials: "Tempera and oil on wood, fresco, marble, and bronze.",
-    resource: "https://smarthistory.org/renaissance-art-in-europe/"
+    movementTip: "Across Renaissance art, look for constructed depth, convincing bodies, and references to classical culture. Compare the artist’s perspective system with the story or person at its center.",
+    resource: { title: "Smarthistory · Renaissance art in Europe", url: "https://smarthistory.org/renaissance-art-in-europe/", description: "A richly illustrated guide to Renaissance artworks, artists, perspective, and the cultural ideas behind the period." }
   },
   {
     id: "baroque", name: "Baroque", period: "c. 1600–1750", region: "Europe and the Americas",
@@ -74,7 +80,8 @@ const movements = [
     story: ["myths", "power", "daily"], material: ["oil"], process: ["layered", "energetic"],
     learning: ["look", "read", "watch", "visit"], notice: "In Caravaggio’s Calling of Saint Matthew, follow the diagonal beam from the upper-right window to Christ’s pointing hand. See which faces catch the light—and which stay in shadow.",
     materials: "Oil paint on canvas, with rich shadows and luminous highlights.",
-    resource: "https://smarthistory.org/baroque-art-in-europe/"
+    movementTip: "Across Baroque art, look for diagonals, theatrical light, and action that seems to continue beyond the frame. Notice how the composition directs your attention and stirs a response.",
+    resource: { title: "Smarthistory · Baroque art in Europe", url: "https://smarthistory.org/baroque-art-in-europe/", description: "A visual introduction to Baroque painting and sculpture, with close readings of dramatic composition, light, and movement." }
   },
   {
     id: "rococo", name: "Rococo", period: "c. 1720–1780", region: "Europe",
@@ -85,7 +92,8 @@ const movements = [
     story: ["daily", "myths", "power"], material: ["oil"], process: ["decorative", "loose"],
     learning: ["look", "read", "watch"], notice: "In Fragonard’s The Swing, find the pink shoe flying into the air, the hidden admirer below, and the statue at the right. Follow the swing’s arc through the garden foliage.",
     materials: "Oil paint, pastel, decorative sculpture, and gilded interiors.",
-    resource: "https://smarthistory.org/rococo/"
+    movementTip: "Across Rococo art, follow delicate curves, pale color, and ornamental surfaces. Consider who had access to the elegant leisure shown—and what the scene leaves outside its frame.",
+    resource: { title: "Smarthistory · Rococo", url: "https://smarthistory.org/rococo/", description: "An approachable overview of Rococo’s playful subjects and decorative style, with artworks and historical context to explore." }
   },
   {
     id: "neoclassicism", name: "Neoclassicism", period: "c. 1760–1830", region: "Europe and the Americas",
@@ -96,7 +104,8 @@ const movements = [
     story: ["power", "myths", "community"], material: ["oil", "stone"], process: ["precise", "monumental"],
     learning: ["look", "read", "watch", "visit"], notice: "In David’s Oath of the Horatii, trace the three arches above the groups. Compare the brothers’ straight, extended arms with the women’s curved, folded bodies.",
     materials: "Smooth oil paint, marble sculpture, and carefully controlled drawing.",
-    resource: "https://smarthistory.org/neoclassicism/"
+    movementTip: "Across Neoclassical art, notice clear outlines, balanced staging, and references to ancient Greece and Rome. Ask what civic or moral ideal the artist wants the viewer to admire.",
+    resource: { title: "Smarthistory · Neoclassicism", url: "https://smarthistory.org/neoclassicism/", description: "An illustrated introduction to Neoclassical painting and sculpture, including the movement’s classical references and political context." }
   },
   {
     id: "romanticism", name: "Romanticism", period: "c. 1780–1850", region: "Europe and the Americas",
@@ -107,7 +116,8 @@ const movements = [
     story: ["nature", "power", "myths"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
     learning: ["look", "read", "watch"], notice: "In Friedrich’s Wanderer above the Sea of Fog, compare the sharply painted rocks in the foreground with the soft, fading mountain layers. The figure faces away, so you borrow his viewpoint.",
     materials: "Oil paint and watercolor, often with expressive skies and sweeping landscapes.",
-    resource: "https://smarthistory.org/romanticism/"
+    movementTip: "Across Romantic art, look for nature or events that dwarf the individual, dramatic weather, and expressive color. Ask whether the scene presents nature as comforting, powerful, or unknowable.",
+    resource: { title: "Tate · Romanticism", url: "https://www.tate.org.uk/art/art-terms/romanticism", description: "Tate’s art-term guide explains Romanticism’s focus on emotion, imagination, and the natural world, with British artists and examples." }
   },
   {
     id: "realism", name: "Realism", period: "c. 1840–1880", region: "Europe",
@@ -118,7 +128,8 @@ const movements = [
     story: ["daily", "community", "power"], material: ["oil"], process: ["layered", "monumental"],
     learning: ["look", "read", "watch", "visit"], notice: "In Millet’s Gleaners, compare the three women bending to collect leftover grain with the distant harvest and full haystacks. Notice how their small gestures fill the foreground.",
     materials: "Oil paint on canvas, with grounded color and carefully observed detail.",
-    resource: "https://smarthistory.org/realism/"
+    movementTip: "Across Realist art, look at who is represented and how ordinary work or daily life is treated. Notice scale, direct observation, and details that make contemporary subjects feel significant.",
+    resource: { title: "Smarthistory · Realism", url: "https://smarthistory.org/realism/", description: "An illustrated, accessible introduction to Realist artists and their focus on contemporary people, labor, and everyday subjects." }
   },
   {
     id: "impressionism", name: "Impressionism", period: "c. 1860s–1880s", region: "France",
@@ -129,7 +140,8 @@ const movements = [
     story: ["nature", "daily", "community"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
     learning: ["look", "watch", "visit", "listen"], notice: "In Monet’s Impression, Sunrise, find the small orange sun and compare it with the gray-blue water around it. Move close to see separate strokes, then step back until they merge into harbor mist.",
     materials: "Oil paint on canvas, often in quick strokes made in changing light.",
-    resource: "https://smarthistory.org/impressionism/"
+    movementTip: "Across Impressionism, compare what a painting looks like from far away and close up. Look for visible strokes, shifting light, modern leisure, and scenes that feel like a passing moment.",
+    resource: { title: "National Gallery of Art · Impressionism", url: "https://www.nga.gov/artworks/impressionism", description: "A museum-curated introduction to Impressionism with artwork examples, historical context, and close-looking insights." }
   },
   {
     id: "post-impressionism", name: "Post-Impressionism", period: "c. 1886–1905", region: "Europe",
@@ -140,7 +152,8 @@ const movements = [
     story: ["nature", "inner", "daily"], material: ["oil"], process: ["loose", "layered"],
     learning: ["look", "read", "watch"], notice: "In Van Gogh’s Starry Night, follow the bright spiral bands across the sky and compare them with the dark, vertical cypress. Find the tiny yellow windows in the village below.",
     materials: "Oil paint, with personal color and distinctive brushwork.",
-    resource: "https://smarthistory.org/post-impressionism/"
+    movementTip: "Across Post-Impressionism, compare each artist’s distinctive choices: Seurat’s optical color, Cézanne’s structured forms, and Van Gogh’s expressive marks are different responses to Impressionism.",
+    resource: { title: "The Met · Post-Impressionism", url: "https://www.metmuseum.org/essays/post-impressionism", description: "A concise, illustrated Met essay introduces Post-Impressionism and compares the different directions taken by its major artists." }
   },
   {
     id: "art-nouveau", name: "Art Nouveau", period: "c. 1890–1910", region: "Europe and beyond",
@@ -151,7 +164,8 @@ const movements = [
     story: ["daily", "inner", "community"], material: ["mixed", "oil"], process: ["decorative", "layered"],
     learning: ["look", "read", "visit"], notice: "In Mucha’s Arts series, follow the flowing hair and plantlike frame around the central figure. Compare the flat decorative border with the softly shaded face and fabric.",
     materials: "Oil, gold leaf, printmaking, stained glass, and architectural metalwork.",
-    resource: "https://www.vam.ac.uk/articles/art-nouveau-an-introduction"
+    movementTip: "Across Art Nouveau, trace plantlike curves through posters, buildings, and objects. Notice how the same visual language crosses the boundary between fine art, design, and everyday surroundings.",
+    resource: { title: "V&A · Art Nouveau: an introduction", url: "https://www.vam.ac.uk/articles/art-nouveau-an-introduction", description: "The V&A’s illustrated overview shows how Art Nouveau shaped graphic design, interiors, architecture, and decorative arts." }
   },
   {
     id: "fauvism", name: "Fauvism", period: "c. 1905–1910", region: "France",
@@ -162,7 +176,8 @@ const movements = [
     story: ["daily", "people", "inner"], material: ["oil"], process: ["loose", "experimental"],
     learning: ["look", "watch", "hands-on"], notice: "In Matisse’s Woman with a Hat, look for the green stripe down the face and the patches of pink, orange, and blue. Notice how the brush marks stay visible instead of blending into natural skin tones.",
     materials: "Oil paint in bold, unmixed color and expressive brushwork.",
-    resource: "https://www.moma.org/collection/terms/28"
+    movementTip: "Across Fauvism, look for colors that describe emotion rather than natural appearance, and brushstrokes left visible. Compare portraits or landscapes with what your eye expects those colors to be.",
+    resource: { title: "MoMA · Fauvism", url: "https://www.moma.org/collection/terms/28", description: "MoMA’s art term introduces Fauvism through its bold color, expressive brushwork, and key artists in the museum’s collection." }
   },
   {
     id: "cubism", name: "Cubism", period: "c. 1907–1914", region: "France and Spain",
@@ -173,7 +188,8 @@ const movements = [
     story: ["daily", "inner", "community"], material: ["oil", "mixed"], process: ["layered", "experimental"],
     learning: ["look", "read", "compare"], notice: "In Gris’s Still Life with Guitar, Book, and Newspaper, find the instrument, printed page, and tabletop. Follow the overlapping planes to see how one object is shown from more than one angle.",
     materials: "Oil paint, paper collage, charcoal, and layered mixed media.",
-    resource: "https://smarthistory.org/cubism/"
+    movementTip: "Across Cubism, search for familiar objects broken into overlapping planes, letters, and changing viewpoints. Compare early, muted Analytic Cubism with later collage and brighter Synthetic Cubism.",
+    resource: { title: "The Met · Cubism", url: "https://www.metmuseum.org/toah/hd/cube/hd_cube.htm", description: "A detailed, illustrated Met essay traces Cubism from fragmented forms to collage, explaining its key experiments and artists." }
   },
   {
     id: "expressionism", name: "Expressionism", period: "c. 1905–1930", region: "Northern Europe",
@@ -184,7 +200,8 @@ const movements = [
     story: ["inner", "daily", "community"], material: ["oil", "print"], process: ["loose", "experimental"],
     learning: ["look", "read", "watch", "listen"], notice: "In Munch’s The Scream, follow the bridge’s diagonal rail toward the distant figures. Compare the figure’s curved outline with the rippling sky and fjord behind it.",
     materials: "Oil and tempera paint, woodcuts, lithography, and expressive drawing.",
-    resource: "https://smarthistory.org/expressionism/"
+    movementTip: "Across Expressionism, look for distorted forms, non-naturalistic color, and visible marks that intensify a feeling. Ask what emotional response the artist puts ahead of realistic description.",
+    resource: { title: "Tate · Expressionism", url: "https://www.tate.org.uk/art/art-terms/e/expressionism", description: "Tate’s art-term guide explains Expressionism’s emotional color, distortion, and brushwork, with artists and examples." }
   },
   {
     id: "symbolism", name: "Symbolism", period: "c. 1880s–1910s", region: "Europe",
@@ -195,7 +212,8 @@ const movements = [
     story: ["dreams", "inner", "myths"], material: ["oil", "mixed"], process: ["precise", "experimental"],
     learning: ["look", "read", "watch", "listen"], notice: "In Redon’s The Cyclops, locate the single oversized eye above the rocky ridge and the tiny sleeping figure below. Compare the creature’s scale with the small landscape.",
     materials: "Oil paint, collage, photography, film, and unexpected combinations.",
-    resource: "https://smarthistory.org/surrealism/"
+    movementTip: "Across Symbolism, identify recurring objects, myths, and dreamlike scenes as clues to inner ideas. Rather than solving a single puzzle, notice how images suggest emotion or mystery.",
+    resource: { title: "Tate · Symbolism", url: "https://www.tate.org.uk/art/art-terms/s/symbolism", description: "A concise art-term entry introduces Symbolism’s use of images and symbols to suggest ideas beyond literal appearances." }
   },
 ];
 
@@ -355,6 +373,7 @@ function setArtworkFallback(image) {
 
 function showPage(id) {
   pageSections.forEach((section) => { section.hidden = section.id !== id; });
+  document.body.dataset.page = id;
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -389,26 +408,6 @@ function renderBrowse() {
 function showMovement(id) {
   const movement = movements.find((item) => item.id === id);
   if (!movement) return;
-  const movementResources = [
-    {
-      title: "Smarthistory",
-      kind: "Read a visual introduction",
-      description: `Get an illustrated introduction to ${movement.name}, how it developed, and what to look for in its artworks.`,
-      url: movement.resource,
-    },
-    {
-      title: "Khan Academy",
-      kind: "Watch a guided lesson",
-      description: `Search free, beginner-friendly art history videos about ${movement.name} and the people, places, and ideas around it.`,
-      url: `https://www.khanacademy.org/search?page_search_query=${encodeURIComponent(movement.name)}`,
-    },
-    {
-      title: "The Met collection",
-      kind: "Explore real collection objects",
-      description: `Browse objects tagged with ${movement.name} and compare their materials, dates, and visual details.`,
-      url: `https://www.metmuseum.org/art/collection/search?q=${encodeURIComponent(movement.name)}`,
-    },
-  ];
   document.querySelector("#detail-content").innerHTML = `
     <article class="movement-detail">
       <div class="detail-copy">
@@ -416,7 +415,8 @@ function showMovement(id) {
         <h1 id="detail-title">${movement.name}</h1>
         <p class="detail-summary">${movement.summary}</p>
         <div class="detail-fact"><span>ARTISTS TO MEET</span><p>${movement.artists}</p></div>
-        <div class="detail-fact"><span>WHAT TO NOTICE</span><p>${movement.notice}</p></div>
+        <div class="detail-fact"><span>IN THIS PAINTING · ${movement.work}</span><p>${movement.notice}</p></div>
+        <div class="detail-fact"><span>ACROSS THE MOVEMENT</span><p>${movement.movementTip}</p></div>
         <div class="detail-fact"><span>MATERIALS & MAKING</span><p>${movement.materials}</p></div>
       </div>
       <figure class="detail-artwork">
@@ -425,16 +425,13 @@ function showMovement(id) {
       </figure>
     </article>
     <section class="detail-resources" aria-labelledby="detail-resources-title">
-      <p class="eyebrow">KEEP EXPLORING · THREE WAYS IN</p>
-      <h2 id="detail-resources-title">Choose your next stop.</h2>
-      <div class="detail-resource-grid">${movementResources.map((resource) => `
-        <article class="detail-resource-card">
-          <span>${resource.kind}</span>
-          <h3>${resource.title}</h3>
-          <p>${resource.description}</p>
-          <a href="${resource.url}" target="_blank" rel="noopener noreferrer">Open ${resource.title} <span aria-hidden="true">↗</span></a>
-        </article>`).join("")}
-      </div>
+      <p class="eyebrow">A TRUSTED NEXT STOP · PICKED FOR THIS MOVEMENT</p>
+      <h2 id="detail-resources-title">${movement.resource.title}</h2>
+      <article class="detail-resource-card">
+        <span>WHAT YOU’LL GET</span>
+        <p>${movement.resource.description}</p>
+        <a href="${movement.resource.url}" target="_blank" rel="noopener noreferrer">Explore ${movement.name} <span aria-hidden="true">↗</span></a>
+      </article>
     </section>
     <div class="detail-next">
       <p class="eyebrow">KEEP FOLLOWING YOUR EYE</p>
@@ -633,8 +630,4 @@ nextButton.addEventListener("click", () => {
   }
 });
 
-const posterMovement = movements.find((movement) => movement.id === "impressionism");
-document.querySelector(".poster-artwork").dataset.artworkId = posterMovement.id;
-document.querySelector(".poster-artwork").src = artworkUrl(posterMovement.file, 1600);
-document.querySelector(".poster-artwork").onerror = function () { setArtworkFallback(this); };
 window.setArtworkFallback = setArtworkFallback;

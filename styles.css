@@ -26,6 +26,7 @@ button { cursor: pointer; }
   min-height: 76px; padding: 0 6.2%; display: flex; justify-content: space-between; align-items: center;
   background: var(--red); color: var(--gold); border-bottom: 1px solid rgba(255,217,64,.28);
 }
+body[data-page="home"] .site-header { display: none; }
 .brand { color: var(--gold); font: 700 20px var(--serif); letter-spacing: -.045em; display: inline-flex; gap: 8px; align-items: center; }
 .brand-star { font: 17px var(--sans); color: #fff1ad; }
 .site-nav { display: flex; gap: 28px; align-items: center; font-size: 12px; }
@@ -50,15 +51,15 @@ button { cursor: pointer; }
 /* Poster cover */
 .home-page { padding: 0 0 55px; background: var(--red); }
 .poster {
-  position: relative; width: 100%; margin: 0; padding: 12px 0 10px; color: var(--gold);
+  position: relative; width: 100%; min-height: 100svh; margin: 0; padding: 10px 0 8px; color: var(--gold);
   background: var(--red);
 }
 .poster-topline, .poster-bottomline {
-  min-height: 30px; padding: 2px 3.2%; display: flex; justify-content: space-between; align-items: center;
+  min-height: clamp(95px, 11vh, 112px); padding: 2px 7.8%; display: flex; justify-content: space-between; align-items: center;
   color: #fce9a1; font-size: 8px; letter-spacing: .16em;
 }
 .poster-image {
-  height: min(65vw, 710px); min-height: 470px; margin: 0 3.2%; border-radius: 55px; overflow: hidden;
+  height: min(76vh, 760px); min-height: 470px; margin: 0 4.7%; border-radius: clamp(30px, 5vw, 78px); overflow: hidden;
   position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center;
   background:
     radial-gradient(ellipse at 63% 38%, rgba(231, 82, 44, .48), transparent 25%),
@@ -76,26 +77,28 @@ button { cursor: pointer; }
     repeating-linear-gradient(90deg, transparent 0 19%, rgba(17,7,5,.7) 20% 22%, transparent 23% 31%);
 }
 .poster-artwork {
-  position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 38%;
-  filter: saturate(.75) brightness(.53) sepia(.12);
+  position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%;
+  filter: saturate(.9) brightness(.58) sepia(.18);
 }
-.poster-artwork.image-fallback { filter: none; }
 .poster-image-wash { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(42,9,7,.38), rgba(54,8,7,.35) 44%, rgba(26,8,7,.68)); }
 .poster-title {
-  margin: -4px 0 0; text-align: center; font-family: var(--serif); font-size: clamp(70px, 10.5vw, 150px);
-  line-height: .73; letter-spacing: -.075em; font-weight: 700; color: var(--gold);
-  text-shadow: 5px 7px 0 rgba(42, 17, 62, .78); position: relative; z-index: 1;
+  position: absolute; z-index: 3; left: 0; right: 0; top: clamp(28px, 3vw, 48px);
+  margin: 0 auto; width: max-content; max-width: 96%; white-space: nowrap; text-align: center;
+  font-family: var(--serif); font-size: clamp(37px, 9.8vw, 148px);
+  line-height: .94; letter-spacing: -.075em; font-weight: 700; color: var(--gold);
+  text-shadow: 5px 7px 0 rgba(42, 17, 62, .78); pointer-events: none;
 }
-.poster-cta { z-index: 2; position: absolute; top: 46%; min-width: 235px; min-height: 64px; font: 25px var(--serif); }
+.poster-cta { z-index: 2; position: absolute; top: 44%; min-width: 235px; min-height: 64px; font: 25px var(--serif); }
 .poster-tagline {
-  z-index: 1; position: absolute; bottom: 20px; margin: 0; width: 94%; padding: 0 2%;
-  color: var(--gold); font: 700 clamp(38px, 6vw, 96px)/.9 var(--serif); letter-spacing: -.065em;
+  z-index: 1; position: absolute; bottom: 18px; margin: 0; width: 96%; padding: 0 1%;
+  color: var(--gold); font: 700 clamp(40px, 7.15vw, 108px)/.89 var(--serif); letter-spacing: -.065em;
   text-align: center; text-shadow: 5px 7px 0 rgba(42, 17, 62, .78);
 }
 .poster-annotation {
   position: absolute; z-index: 1; right: 3%; top: 50%; writing-mode: vertical-rl; color: #fce9a1;
   font-size: 8px; letter-spacing: .2em;
 }
+.poster-bottomline { min-height: clamp(65px, 9vh, 90px); padding-left: 7.8%; padding-right: 7.8%; }
 .home-intro { text-align: center; padding: 32px 15px 47px; color: var(--gold); }
 .home-intro > p { font: 22px var(--serif); margin: 0 0 13px; }
 .home-intro .text-link { color: var(--cream); }
@@ -255,17 +258,19 @@ button { cursor: pointer; }
 .site-footer > a:last-child { color: var(--gold); font-weight: 700; }
 
 @media (min-width: 1250px) {
-  .poster-image { height: min(61vw, 760px); }
+  .poster-image { height: min(76vh, 760px); }
 }
 @media (max-width: 760px) {
   .site-header { padding: 0 5%; min-height: 67px; }
   .site-nav { gap: 14px; }
   .site-nav > a { font-size: 10px; }
   .nav-cta { min-height: 35px; padding: 0 12px; gap: 9px; font-size: 10px; }
-  .home-page { padding: 0 0 40px; }
-  .poster-image { margin: 0 3.2%; min-height: 440px; height: 70vw; border-radius: 34px; }
-  .poster-title { font-size: clamp(66px, 10vw, 98px); }
-  .poster-tagline { width: 94%; bottom: 22px; font-size: clamp(36px, 6vw, 64px); }
+  .home-page { padding: 0; }
+  .poster { min-height: 100svh; padding-top: 5px; }
+  .poster-topline { min-height: 9vh; padding: 2px 6%; font-size: 7px; }
+  .poster-image { margin: 0 4.7%; min-height: 0; height: 76vh; border-radius: 34px; }
+  .poster-title { top: 10vh; font-size: clamp(38px, 8.5vw, 66px); max-width: 96%; }
+  .poster-tagline { width: 96%; bottom: 22px; font-size: clamp(38px, 7.4vw, 64px); }
   .poster-annotation { display: none; }
   .poster-topline, .poster-bottomline { font-size: 7px; padding: 2px 3%; }
   .home-note { padding: 23px; grid-template-columns: 37px 1fr; gap: 14px; }
@@ -296,13 +301,15 @@ button { cursor: pointer; }
   .site-nav > a span { display: none; }
   .nav-cta { font-size: 0; width: 36px; padding: 0; gap: 0; }
   .nav-cta span { font-size: 15px; }
-  .poster { padding-top: 8px; }
-  .poster-topline, .poster-bottomline { min-height: 27px; letter-spacing: .08em; }
-  .poster-image { min-height: 490px; height: 125vw; margin: 0 3.2%; border-radius: 25px; }
-  .poster-title { margin-top: 15px; font-size: clamp(61px, 14vw, 83px); line-height: .78; }
-  .poster-cta { top: 47%; min-width: 185px; min-height: 54px; font-size: 21px; }
-  .poster-tagline { bottom: 15px; width: 94%; font-size: clamp(34px, 7.5vw, 45px); line-height: .92; padding: 0 7px; }
-  .poster-tagline br { display: none; }
+  .poster { padding-top: 3px; min-height: 100svh; }
+  .poster-topline { min-height: 8vh; letter-spacing: .08em; }
+  .poster-bottomline { min-height: 35px; letter-spacing: .06em; font-size: 6px; }
+  .poster-image { min-height: 0; height: 78svh; max-height: 730px; margin: 0 4.7%; border-radius: 25px; }
+  .poster-title { top: 9vh; font-size: clamp(34px, 8.7vw, 45px); max-width: 97%; }
+  .poster-cta { top: 45%; min-width: 185px; min-height: 54px; font-size: 21px; }
+  .poster-tagline { bottom: 17px; width: 98%; font-size: clamp(30px, 8vw, 39px); line-height: .98; padding: 0 5px; }
+  .poster-annotation { display: none; }
+  .poster-bottomline span:last-child { text-align: right; }
   .home-intro { padding: 25px 10px 36px; }
   .home-intro > p { font-size: 19px; }
   .home-note { grid-template-columns: 1fr; gap: 9px; padding: 20px; }
