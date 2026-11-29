@@ -6,7 +6,7 @@ const movements = [
     work: "Bust of Nefertiti", artist: "Thutmose", file: "Nefertiti_berlin.jpg",
     look: ["people", "patterns", "balanced"], mood: ["serene", "mysterious", "reflective"],
     story: ["myths", "power", "community"], material: ["stone", "tempera"], process: ["precise", "decorative"],
-    learning: ["look", "read", "visit"], notice: "Notice how a face, eye, or figure can combine several viewpoints at once.",
+    learning: ["look", "read", "visit"], notice: "Look at the Nefertiti bust’s long neck, high crown, and eyes: one is inlaid while the other was left unfinished. Compare the smooth stone face with the detailed crown.",
     materials: "Painted limestone, carved stone, gold, and precious inlays.",
     resource: "https://smarthistory.org/ancient-egypt/"
   },
@@ -14,10 +14,10 @@ const movements = [
     id: "ancient-greek", name: "Ancient Greek art", period: "c. 900–31 BCE", region: "Mediterranean",
     summary: "From painted pottery to monumental temples, Greek artists explored the human body, civic life, and stories of gods and heroes.",
     artists: "Exekias · Polykleitos · Unknown makers",
-    work: "The Discobolus (Discus Thrower)", artist: "Myron (Roman copy after a Greek original)", file: "Discobolus_in_Museo_Nazionale_Romano.jpg",
+    work: "The Discobolus (Discus Thrower)", artist: "Myron (Roman copy after a Greek original)", file: "Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
     look: ["people", "balanced", "shapes"], mood: ["dramatic", "joyful", "reflective"],
     story: ["myths", "daily", "community"], material: ["stone", "tempera"], process: ["precise", "monumental"],
-    learning: ["look", "read", "visit"], notice: "Follow the curve of the body and see how a moment of motion is held still.",
+    learning: ["look", "read", "visit"], notice: "In the Discobolus, trace the arc from the athlete’s lowered hand through his shoulder to the raised arm. Notice how the twist makes a still marble figure feel ready to move.",
     materials: "Marble, bronze, terracotta, and painted pottery.",
     resource: "https://smarthistory.org/ancient-greece/"
   },
@@ -28,7 +28,7 @@ const movements = [
     work: "Alexander Mosaic", artist: "Unknown Roman mosaicists", file: "Alexander_Mosaic.jpg",
     look: ["patterns", "people", "energetic"], mood: ["dramatic", "joyful", "reflective"],
     story: ["daily", "power", "community"], material: ["stone", "mixed"], process: ["precise", "layered"],
-    learning: ["look", "read", "visit"], notice: "Look closely at tiny pieces of stone that build one sweeping scene.",
+    learning: ["look", "read", "visit"], notice: "In the Alexander Mosaic, follow the spears and horses toward the two central faces. Then look for tiny tesserae that form reflected light, dust, and armor.",
     materials: "Stone and glass mosaic, marble, fresco, and bronze.",
     resource: "https://smarthistory.org/ancient-rome/"
   },
@@ -36,10 +36,10 @@ const movements = [
     id: "byzantine", name: "Byzantine art", period: "c. 330–1453", region: "Eastern Mediterranean",
     summary: "Glowing mosaics and icons brought spiritual stories into richly decorated churches across the Byzantine world.",
     artists: "The mosaicists of Ravenna · Icon painters · Unknown makers",
-    work: "Empress Theodora and Her Attendants", artist: "Unknown mosaicists", file: "Empress_Theodora_mosaic.jpg",
+    work: "Empress Theodora and Her Attendants", artist: "Unknown mosaicists", file: "Empress_Theodora.jpg",
     look: ["patterns", "color", "balanced"], mood: ["serene", "mysterious", "reflective"],
     story: ["myths", "power", "community"], material: ["tempera", "mixed"], process: ["decorative", "precise"],
-    learning: ["look", "read", "visit"], notice: "See how gold backgrounds and repeated patterns make figures feel otherworldly.",
+    learning: ["look", "read", "visit"], notice: "In Theodora’s San Vitale mosaic, compare the halo and purple robe with the attendants’ patterned hems. Follow the feet: the figures appear to stand on a narrow strip of ground.",
     materials: "Glass and gold tesserae, tempera, wood panels, and carved ivory.",
     resource: "https://smarthistory.org/byzantine-art/"
   },
@@ -47,10 +47,10 @@ const movements = [
     id: "gothic", name: "Gothic art", period: "c. 1140–1500", region: "Europe",
     summary: "Pointed arches, jewel-like windows, and expressive figures transformed churches into spaces full of color and light.",
     artists: "Abbot Suger · Master craftsmen · Unknown makers",
-    work: "The South Rose Window, Chartres Cathedral", artist: "Unknown glassmakers", file: "Chartres_Cathedral_South_Rose_Window.jpg",
+    work: "Stained Glass Window, Chartres Cathedral", artist: "Unknown glassmakers", file: "Stained_glass_window,_Chartres_Cathedral,_France_(25846429952).jpg",
     look: ["color", "patterns", "monumental"], mood: ["serene", "mysterious", "joyful"],
     story: ["myths", "community", "power"], material: ["mixed", "stone"], process: ["decorative", "monumental"],
-    learning: ["look", "read", "visit"], notice: "Look through the colored glass: light itself becomes part of the artwork.",
+    learning: ["look", "read", "visit"], notice: "Look for the lead lines that divide the Chartres glass into small colored panels. Find a red or blue scene, then notice how daylight changes its color and brightness.",
     materials: "Stained glass, stone, wood, gold leaf, and tempera.",
     resource: "https://smarthistory.org/gothic-art/"
   },
@@ -61,7 +61,7 @@ const movements = [
     work: "The Birth of Venus", artist: "Sandro Botticelli", file: "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
     look: ["people", "balanced", "color"], mood: ["serene", "joyful", "reflective"],
     story: ["myths", "power", "daily"], material: ["tempera", "oil"], process: ["precise", "decorative"],
-    learning: ["look", "read", "watch", "visit"], notice: "Trace the lines that guide your eye across the figures and landscape.",
+    learning: ["look", "read", "watch", "visit"], notice: "In Botticelli’s Birth of Venus, follow the curving shoreline and the windblown hair toward Venus. Compare the delicate outlines with the shallow, flattened space behind her.",
     materials: "Tempera and oil on wood, fresco, marble, and bronze.",
     resource: "https://smarthistory.org/renaissance-art-in-europe/"
   },
@@ -69,10 +69,10 @@ const movements = [
     id: "baroque", name: "Baroque", period: "c. 1600–1750", region: "Europe and the Americas",
     summary: "Bold movement, theatrical light, and intense feeling pull the viewer straight into the heart of a scene.",
     artists: "Artemisia Gentileschi · Caravaggio · Rembrandt van Rijn",
-    work: "The Calling of Saint Matthew", artist: "Caravaggio", file: "The_Calling_of_Saint_Matthew-Caravaggio_(1599-1600).jpg",
+    work: "The Calling of Saint Matthew", artist: "Caravaggio", file: "Caravaggio_-_La_vocazione_di_San_Matteo.jpg",
     look: ["dramatic", "people", "color"], mood: ["dramatic", "mysterious", "reflective"],
     story: ["myths", "power", "daily"], material: ["oil"], process: ["layered", "energetic"],
-    learning: ["look", "read", "watch", "visit"], notice: "Find the beam of light. Follow it to the person whose story is changing.",
+    learning: ["look", "read", "watch", "visit"], notice: "In Caravaggio’s Calling of Saint Matthew, follow the diagonal beam from the upper-right window to Christ’s pointing hand. See which faces catch the light—and which stay in shadow.",
     materials: "Oil paint on canvas, with rich shadows and luminous highlights.",
     resource: "https://smarthistory.org/baroque-art-in-europe/"
   },
@@ -80,10 +80,10 @@ const movements = [
     id: "rococo", name: "Rococo", period: "c. 1720–1780", region: "Europe",
     summary: "Elegant, playful scenes filled with pastel color, intricate ornament, and the pleasures of intimate social life.",
     artists: "Jean-Honoré Fragonard · Élisabeth Vigée Le Brun · François Boucher",
-    work: "The Swing", artist: "Jean-Honoré Fragonard", file: "The_Swing_(Fragonard).jpg",
+    work: "The Swing", artist: "Jean-Honoré Fragonard", file: "Fragonard,_The_Swing.jpg",
     look: ["color", "patterns", "energetic"], mood: ["playful", "joyful", "serene"],
     story: ["daily", "myths", "power"], material: ["oil"], process: ["decorative", "loose"],
-    learning: ["look", "read", "watch"], notice: "Spot the tiny details and curving lines that give the scene its lightness.",
+    learning: ["look", "read", "watch"], notice: "In Fragonard’s The Swing, find the pink shoe flying into the air, the hidden admirer below, and the statue at the right. Follow the swing’s arc through the garden foliage.",
     materials: "Oil paint, pastel, decorative sculpture, and gilded interiors.",
     resource: "https://smarthistory.org/rococo/"
   },
@@ -94,7 +94,7 @@ const movements = [
     work: "Oath of the Horatii", artist: "Jacques-Louis David", file: "Jacques-Louis_David_-_Oath_of_the_Horatii.jpg",
     look: ["balanced", "shapes", "people"], mood: ["dramatic", "reflective", "serene"],
     story: ["power", "myths", "community"], material: ["oil", "stone"], process: ["precise", "monumental"],
-    learning: ["look", "read", "watch", "visit"], notice: "Notice the strong geometry and how each gesture serves the story.",
+    learning: ["look", "read", "watch", "visit"], notice: "In David’s Oath of the Horatii, trace the three arches above the groups. Compare the brothers’ straight, extended arms with the women’s curved, folded bodies.",
     materials: "Smooth oil paint, marble sculpture, and carefully controlled drawing.",
     resource: "https://smarthistory.org/neoclassicism/"
   },
@@ -102,10 +102,10 @@ const movements = [
     id: "romanticism", name: "Romanticism", period: "c. 1780–1850", region: "Europe and the Americas",
     summary: "Sublime landscapes, dramatic events, and powerful emotions put imagination and individual experience at the center.",
     artists: "J. M. W. Turner · Caspar David Friedrich · Eugène Delacroix",
-    work: "Wanderer above the Sea of Fog", artist: "Caspar David Friedrich", file: "Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpg",
+    work: "Wanderer above the Sea of Fog", artist: "Caspar David Friedrich", file: "Caspar_David_Friedrich_Wanderer_above_the_Sea_of_Fog.jpg",
     look: ["nature", "color", "monumental"], mood: ["reflective", "mysterious", "dramatic"],
     story: ["nature", "power", "myths"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
-    learning: ["look", "read", "watch"], notice: "Imagine standing where the figure stands. What can you see, and what stays hidden?",
+    learning: ["look", "read", "watch"], notice: "In Friedrich’s Wanderer above the Sea of Fog, compare the sharply painted rocks in the foreground with the soft, fading mountain layers. The figure faces away, so you borrow his viewpoint.",
     materials: "Oil paint and watercolor, often with expressive skies and sweeping landscapes.",
     resource: "https://smarthistory.org/romanticism/"
   },
@@ -116,7 +116,7 @@ const movements = [
     work: "The Gleaners", artist: "Jean-François Millet", file: "Jean-François_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
     look: ["daily", "people", "earthy"], mood: ["reflective", "serene", "dramatic"],
     story: ["daily", "community", "power"], material: ["oil"], process: ["layered", "monumental"],
-    learning: ["look", "read", "watch", "visit"], notice: "Look at the workers’ gestures and what the painting asks you to value.",
+    learning: ["look", "read", "watch", "visit"], notice: "In Millet’s Gleaners, compare the three women bending to collect leftover grain with the distant harvest and full haystacks. Notice how their small gestures fill the foreground.",
     materials: "Oil paint on canvas, with grounded color and carefully observed detail.",
     resource: "https://smarthistory.org/realism/"
   },
@@ -127,7 +127,7 @@ const movements = [
     work: "Impression, Sunrise", artist: "Claude Monet", file: "Claude_Monet,_Impression,_soleil_levant.jpg",
     look: ["color", "nature", "loose"], mood: ["serene", "playful", "reflective"],
     story: ["nature", "daily", "community"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
-    learning: ["look", "watch", "visit", "listen"], notice: "Stand back to see the scene, then move close to meet each brushstroke.",
+    learning: ["look", "watch", "visit", "listen"], notice: "In Monet’s Impression, Sunrise, find the small orange sun and compare it with the gray-blue water around it. Move close to see separate strokes, then step back until they merge into harbor mist.",
     materials: "Oil paint on canvas, often in quick strokes made in changing light.",
     resource: "https://smarthistory.org/impressionism/"
   },
@@ -138,7 +138,7 @@ const movements = [
     work: "The Starry Night", artist: "Vincent van Gogh", file: "Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
     look: ["color", "shapes", "energetic"], mood: ["reflective", "dramatic", "mysterious"],
     story: ["nature", "inner", "daily"], material: ["oil"], process: ["loose", "layered"],
-    learning: ["look", "read", "watch"], notice: "Follow the marks: do they describe the night, or how the night feels?",
+    learning: ["look", "read", "watch"], notice: "In Van Gogh’s Starry Night, follow the bright spiral bands across the sky and compare them with the dark, vertical cypress. Find the tiny yellow windows in the village below.",
     materials: "Oil paint, with personal color and distinctive brushwork.",
     resource: "https://smarthistory.org/post-impressionism/"
   },
@@ -146,10 +146,10 @@ const movements = [
     id: "art-nouveau", name: "Art Nouveau", period: "c. 1890–1910", region: "Europe and beyond",
     summary: "An international style brought art into daily life through flowing lines, botanical forms, architecture, and decorative design.",
     artists: "Alphonse Mucha · Aubrey Beardsley · Hector Guimard",
-    work: "The Kiss", artist: "Gustav Klimt", file: "Gustav_Klimt_-_The_Kiss_-_Google_Art_Project.jpg",
+    work: "The Arts", artist: "Alphonse Mucha", file: "Alfons_Mucha_-_The_Arts_(series),_1898.jpg",
     look: ["patterns", "color", "nature"], mood: ["playful", "serene", "joyful"],
     story: ["daily", "inner", "community"], material: ["mixed", "oil"], process: ["decorative", "layered"],
-    learning: ["look", "read", "visit"], notice: "Trace the sinuous lines and compare the patterns around each figure.",
+    learning: ["look", "read", "visit"], notice: "In Mucha’s Arts series, follow the flowing hair and plantlike frame around the central figure. Compare the flat decorative border with the softly shaded face and fabric.",
     materials: "Oil, gold leaf, printmaking, stained glass, and architectural metalwork.",
     resource: "https://www.vam.ac.uk/articles/art-nouveau-an-introduction"
   },
@@ -157,10 +157,10 @@ const movements = [
     id: "fauvism", name: "Fauvism", period: "c. 1905–1910", region: "France",
     summary: "Fauvist painters let vivid, sometimes unexpected color take the lead, choosing expression over realistic description.",
     artists: "Henri Matisse · André Derain · Kees van Dongen",
-    work: "Woman with a Hat", artist: "Henri Matisse", file: "Henri_Matisse_-_Woman_with_a_Hat_-_Google_Art_Project.jpg",
+    work: "Woman with a Hat", artist: "Henri Matisse", file: "Matisse-Woman-with-a-Hat.jpg",
     look: ["color", "shapes", "bold"], mood: ["playful", "joyful", "dramatic"],
     story: ["daily", "people", "inner"], material: ["oil"], process: ["loose", "experimental"],
-    learning: ["look", "watch", "hands-on"], notice: "Look past the colors that describe things and notice how they make you feel.",
+    learning: ["look", "watch", "hands-on"], notice: "In Matisse’s Woman with a Hat, look for the green stripe down the face and the patches of pink, orange, and blue. Notice how the brush marks stay visible instead of blending into natural skin tones.",
     materials: "Oil paint in bold, unmixed color and expressive brushwork.",
     resource: "https://www.moma.org/collection/terms/28"
   },
@@ -171,7 +171,7 @@ const movements = [
     work: "Still Life with Guitar, Book, and Newspaper", artist: "Juan Gris", file: "Stilleben_mit_Gitarre,_Buch_und_Zeitung_-_Juan_Gris_(Kunstmuseum_Basel).jpg",
     look: ["shapes", "patterns", "balanced"], mood: ["mysterious", "playful", "reflective"],
     story: ["daily", "inner", "community"], material: ["oil", "mixed"], process: ["layered", "experimental"],
-    learning: ["look", "read", "compare"], notice: "Find a familiar object. How many different viewpoints can you spot?",
+    learning: ["look", "read", "compare"], notice: "In Gris’s Still Life with Guitar, Book, and Newspaper, find the instrument, printed page, and tabletop. Follow the overlapping planes to see how one object is shown from more than one angle.",
     materials: "Oil paint, paper collage, charcoal, and layered mixed media.",
     resource: "https://smarthistory.org/cubism/"
   },
@@ -182,7 +182,7 @@ const movements = [
     work: "The Scream", artist: "Edvard Munch", file: "Edvard-Munch-The-Scream.jpg",
     look: ["color", "bold", "energetic"], mood: ["dramatic", "mysterious", "reflective"],
     story: ["inner", "daily", "community"], material: ["oil", "print"], process: ["loose", "experimental"],
-    learning: ["look", "read", "watch", "listen"], notice: "Notice how the landscape and the figure seem to share the same feeling.",
+    learning: ["look", "read", "watch", "listen"], notice: "In Munch’s The Scream, follow the bridge’s diagonal rail toward the distant figures. Compare the figure’s curved outline with the rippling sky and fjord behind it.",
     materials: "Oil and tempera paint, woodcuts, lithography, and expressive drawing.",
     resource: "https://smarthistory.org/expressionism/"
   },
@@ -193,7 +193,7 @@ const movements = [
     work: "The Cyclops", artist: "Odilon Redon", file: "Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
     look: ["dreamlike", "shapes", "color"], mood: ["mysterious", "playful", "reflective"],
     story: ["dreams", "inner", "myths"], material: ["oil", "mixed"], process: ["precise", "experimental"],
-    learning: ["look", "read", "watch", "listen"], notice: "Describe the scene as if it were a dream. Which detail feels like a symbol?",
+    learning: ["look", "read", "watch", "listen"], notice: "In Redon’s The Cyclops, locate the single oversized eye above the rocky ridge and the tiny sleeping figure below. Compare the creature’s scale with the small landscape.",
     materials: "Oil paint, collage, photography, film, and unexpected combinations.",
     resource: "https://smarthistory.org/surrealism/"
   },
@@ -389,6 +389,26 @@ function renderBrowse() {
 function showMovement(id) {
   const movement = movements.find((item) => item.id === id);
   if (!movement) return;
+  const movementResources = [
+    {
+      title: "Smarthistory",
+      kind: "Read a visual introduction",
+      description: `Get an illustrated introduction to ${movement.name}, how it developed, and what to look for in its artworks.`,
+      url: movement.resource,
+    },
+    {
+      title: "Khan Academy",
+      kind: "Watch a guided lesson",
+      description: `Search free, beginner-friendly art history videos about ${movement.name} and the people, places, and ideas around it.`,
+      url: `https://www.khanacademy.org/search?page_search_query=${encodeURIComponent(movement.name)}`,
+    },
+    {
+      title: "The Met collection",
+      kind: "Explore real collection objects",
+      description: `Browse objects tagged with ${movement.name} and compare their materials, dates, and visual details.`,
+      url: `https://www.metmuseum.org/art/collection/search?q=${encodeURIComponent(movement.name)}`,
+    },
+  ];
   document.querySelector("#detail-content").innerHTML = `
     <article class="movement-detail">
       <div class="detail-copy">
@@ -398,13 +418,24 @@ function showMovement(id) {
         <div class="detail-fact"><span>ARTISTS TO MEET</span><p>${movement.artists}</p></div>
         <div class="detail-fact"><span>WHAT TO NOTICE</span><p>${movement.notice}</p></div>
         <div class="detail-fact"><span>MATERIALS & MAKING</span><p>${movement.materials}</p></div>
-        <a class="button button-gold" href="${movement.resource}" target="_blank" rel="noopener noreferrer">Explore the movement <span aria-hidden="true">↗</span></a>
       </div>
       <figure class="detail-artwork">
         <img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 1500)}" alt="${movement.work}, by ${movement.artist}" onerror="setArtworkFallback(this)" />
         <figcaption><strong>${movement.work}</strong><span>${movement.artist}</span><a href="${filePageUrl(movement.file)}" target="_blank" rel="noopener noreferrer">Image source & details ↗</a></figcaption>
       </figure>
     </article>
+    <section class="detail-resources" aria-labelledby="detail-resources-title">
+      <p class="eyebrow">KEEP EXPLORING · THREE WAYS IN</p>
+      <h2 id="detail-resources-title">Choose your next stop.</h2>
+      <div class="detail-resource-grid">${movementResources.map((resource) => `
+        <article class="detail-resource-card">
+          <span>${resource.kind}</span>
+          <h3>${resource.title}</h3>
+          <p>${resource.description}</p>
+          <a href="${resource.url}" target="_blank" rel="noopener noreferrer">Open ${resource.title} <span aria-hidden="true">↗</span></a>
+        </article>`).join("")}
+      </div>
+    </section>
     <div class="detail-next">
       <p class="eyebrow">KEEP FOLLOWING YOUR EYE</p>
       <p>You don’t have to study this in order. Pick another door, or let your interests make you a path.</p>
@@ -424,21 +455,22 @@ function renderQuestion() {
   const question = questions[currentQuestion];
   const step = currentQuestion + 1;
   const percent = Math.round((step / questions.length) * 100);
+  const options = [...question.options, ["open", "I’m open to anything", "Surprise me with something I might not have chosen", "✳"]];
   document.querySelector("#progress-step").textContent = `${String(step).padStart(2, "0")} / ${String(questions.length).padStart(2, "0")}`;
   document.querySelector("#progress-percent").textContent = `${percent}%`;
   document.querySelector("#progress-fill").style.width = `${percent}%`;
   backButton.disabled = currentQuestion === 0;
-  nextButton.disabled = !answers[currentQuestion];
+  nextButton.disabled = !answers[currentQuestion]?.length;
   nextButton.innerHTML = currentQuestion === questions.length - 1
     ? 'Show me my path <span aria-hidden="true">↗</span>'
     : 'Continue <span aria-hidden="true">→</span>';
   questionContent.innerHTML = `
     <div class="question-meta"><span>${question.category}</span><span>QUESTION 0${step}</span></div>
     <h2 class="question-title">${question.title}</h2>
-    <p class="question-subtitle">${question.subtitle}</p>
+    <p class="question-subtitle">${question.subtitle} <span class="selection-hint">Choose any that fit, or pick “I’m open to anything.”</span></p>
     <div class="choices-grid" role="group" aria-label="${question.title}">
-      ${question.options.map(([value, label, description, symbol]) => `
-        <button class="choice-card" type="button" aria-pressed="${answers[currentQuestion] === value}" data-answer="${value}">
+      ${options.map(([value, label, description, symbol]) => `
+        <button class="choice-card" type="button" aria-pressed="${answers[currentQuestion]?.includes(value) || false}" data-answer="${value}">
           <span class="choice-symbol" aria-hidden="true">${symbol}</span>
           <span><span class="choice-label">${label}</span><span class="choice-description">${description}</span></span>
           <span class="choice-check" aria-hidden="true">✓</span>
@@ -447,21 +479,34 @@ function renderQuestion() {
     </div>`;
   questionContent.querySelectorAll("[data-answer]").forEach((button) => {
     button.addEventListener("click", () => {
-      answers[currentQuestion] = button.dataset.answer;
+      const selected = answers[currentQuestion] || [];
+      const value = button.dataset.answer;
+      if (value === "open") {
+        answers[currentQuestion] = selected.includes("open") ? [] : ["open"];
+      } else {
+        const nextSelection = selected.filter((item) => item !== "open");
+        answers[currentQuestion] = nextSelection.includes(value)
+          ? nextSelection.filter((item) => item !== value)
+          : [...nextSelection, value];
+      }
       questionContent.querySelectorAll("[data-answer]").forEach((choice) => {
-        choice.setAttribute("aria-pressed", String(choice === button));
+        choice.setAttribute("aria-pressed", String(answers[currentQuestion].includes(choice.dataset.answer)));
       });
-      nextButton.disabled = false;
+      nextButton.disabled = answers[currentQuestion].length === 0;
     });
   });
 }
 
 function recommendations() {
+  if (answers.every((selected) => selected.includes("open"))) {
+    return ["byzantine", "impressionism", "cubism"].map((id) => movements.find((movement) => movement.id === id));
+  }
   return movements.map((movement, index) => {
     let score = 0;
     questions.forEach((question, questionIndex) => {
       const tags = movement[question.key] || [];
-      if (tags.includes(answers[questionIndex])) score += question.key === "learning" ? 1 : 2;
+      const selected = answers[questionIndex].filter((answer) => answer !== "open");
+      score += selected.filter((answer) => tags.includes(answer)).length * (question.key === "learning" ? 1 : 2);
     });
     return { movement, score, index };
   }).sort((a, b) => b.score - a.score || a.index - b.index)
@@ -470,7 +515,8 @@ function recommendations() {
 }
 
 function learningResources() {
-  const selected = answers.filter((answer, index) => questions[index].key === "learning");
+  const selected = answers.flatMap((answer, index) => questions[index].key === "learning" ? answer : [])
+    .filter((answer) => answer !== "open");
   return [...resources].sort((a, b) =>
     b.formats.filter((format) => selected.includes(format)).length -
     a.formats.filter((format) => selected.includes(format)).length
@@ -495,12 +541,15 @@ function createResults() {
   const matches = recommendations();
   const roadmap = roadmapFor(matches);
   const resourcesForYou = learningResources();
+  const isFullyOpen = answers.every((selected) => selected.includes("open"));
   document.querySelector("#results-content").innerHTML = `
     <div class="results-hero">
       <div>
         <p class="eyebrow">YOUR PERSONAL ART HISTORY FIELD GUIDE</p>
         <h1 id="results-title">A path that starts with <em>your eye.</em></h1>
-        <p>Made around the looks, moods, and materials you picked. Take it one week at a time, skip around, or follow whichever artwork keeps calling you back.</p>
+        <p>${isFullyOpen
+          ? "You stayed open to surprise. Here are three very different places to start, picked to make wandering easy. Follow whichever artwork keeps calling you back."
+          : "Made around the looks, moods, and materials you picked. Take it one week at a time, skip around, or follow whichever artwork keeps calling you back."}</p>
       </div>
       <span class="results-asterisk" aria-hidden="true">✳</span>
     </div>
@@ -575,7 +624,7 @@ backButton.addEventListener("click", () => {
   }
 });
 nextButton.addEventListener("click", () => {
-  if (answers[currentQuestion] === undefined) return;
+  if (!answers[currentQuestion]?.length) return;
   if (currentQuestion < questions.length - 1) {
     currentQuestion += 1;
     renderQuestion();
