@@ -1,161 +1,423 @@
-const questions = [
+const movements = [
   {
-    kicker: "FIRST, LET’S TALK TIME",
-    title: "Where do you feel drawn?",
-    subtitle: "No need to know the dates. Choose the chapter that feels interesting—or let us surprise you.",
-    key: "era",
-    options: [
-      { value: "ancient", label: "Ancient worlds", description: "Myths, rituals, and the art of early civilizations", symbol: "◉" },
-      { value: "renaissance", label: "The Renaissance", description: "Big ideas, human stories, and a fresh perspective", symbol: "✳" },
-      { value: "nineteenth", label: "The 19th century", description: "Changing cities, vivid light, and modern life", symbol: "☼" },
-      { value: "modern", label: "Modern art", description: "New ways of seeing, making, and thinking", symbol: "◒" },
-      { value: "contemporary", label: "Art being made today", description: "Living artists and the world around us", symbol: "↗" },
-      { value: "surprise", label: "Surprise me", description: "I’m open to wherever this takes me", symbol: "?" },
-    ],
+    id: "ancient-egypt", name: "Ancient Egyptian art", period: "c. 3000–30 BCE", region: "Nile Valley",
+    summary: "Art made for daily life, devotion, and eternity, shaped by a visual language that stayed recognizable for thousands of years.",
+    artists: "Tomb painters of Thebes · Thutmose · Unknown makers",
+    work: "Bust of Nefertiti", artist: "Thutmose", file: "Nefertiti_berlin.jpg",
+    look: ["people", "patterns", "balanced"], mood: ["serene", "mysterious", "reflective"],
+    story: ["myths", "power", "community"], material: ["stone", "tempera"], process: ["precise", "decorative"],
+    learning: ["look", "read", "visit"], notice: "Notice how a face, eye, or figure can combine several viewpoints at once.",
+    materials: "Painted limestone, carved stone, gold, and precious inlays.",
+    resource: "https://smarthistory.org/ancient-egypt/"
   },
   {
-    kicker: "FOLLOW YOUR EYE",
-    title: "What do you notice first?",
-    subtitle: "Go with your gut. You can pick one that feels most like you.",
-    key: "lens",
-    options: [
-      { value: "color", label: "Color & light", description: "Atmosphere, mood, and the way a scene glows", symbol: "◉" },
-      { value: "ideas", label: "Big ideas", description: "Symbols, stories, and questions beneath the surface", symbol: "✳" },
-      { value: "people", label: "People & portraits", description: "Faces, identity, and the lives in a painting", symbol: "◌" },
-      { value: "everyday", label: "Everyday moments", description: "Ordinary places made worth looking at", symbol: "⌂" },
-      { value: "form", label: "Shape & materials", description: "Unexpected forms and how things are made", symbol: "◒" },
-    ],
+    id: "ancient-greek", name: "Ancient Greek art", period: "c. 900–31 BCE", region: "Mediterranean",
+    summary: "From painted pottery to monumental temples, Greek artists explored the human body, civic life, and stories of gods and heroes.",
+    artists: "Exekias · Polykleitos · Unknown makers",
+    work: "The Discobolus (Discus Thrower)", artist: "Myron (Roman copy after a Greek original)", file: "Discobolus_in_Museo_Nazionale_Romano.jpg",
+    look: ["people", "balanced", "shapes"], mood: ["dramatic", "joyful", "reflective"],
+    story: ["myths", "daily", "community"], material: ["stone", "tempera"], process: ["precise", "monumental"],
+    learning: ["look", "read", "visit"], notice: "Follow the curve of the body and see how a moment of motion is held still.",
+    materials: "Marble, bronze, terracotta, and painted pottery.",
+    resource: "https://smarthistory.org/ancient-greece/"
   },
   {
-    kicker: "MAKE IT YOUR KIND OF LEARNING",
-    title: "How do you like to explore?",
-    subtitle: "We’ll use this to point you toward resources that fit your rhythm.",
-    key: "format",
-    options: [
-      { value: "look", label: "Let me look closely", description: "Images, museum collections, and visual details", symbol: "◉" },
-      { value: "read", label: "I like a good read", description: "Essays and stories I can take at my own pace", symbol: "≋" },
-      { value: "watch", label: "Show me a video", description: "A friendly voice to guide the way", symbol: "▷" },
-      { value: "mix", label: "A little bit of everything", description: "Keep it varied and follow the thread", symbol: "✳" },
-    ],
+    id: "roman", name: "Roman art", period: "c. 500 BCE–476 CE", region: "Roman Empire",
+    summary: "Roman art borrowed widely and made it its own, from vivid domestic mosaics to portraits, public monuments, and ambitious architecture.",
+    artists: "Roman mosaicists · Portrait sculptors · Unknown makers",
+    work: "Alexander Mosaic", artist: "Unknown Roman mosaicists", file: "Alexander_Mosaic.jpg",
+    look: ["patterns", "people", "energetic"], mood: ["dramatic", "joyful", "reflective"],
+    story: ["daily", "power", "community"], material: ["stone", "mixed"], process: ["precise", "layered"],
+    learning: ["look", "read", "visit"], notice: "Look closely at tiny pieces of stone that build one sweeping scene.",
+    materials: "Stone and glass mosaic, marble, fresco, and bronze.",
+    resource: "https://smarthistory.org/ancient-rome/"
   },
   {
-    kicker: "A LAST LITTLE THING",
-    title: "What feels like a good pace?",
-    subtitle: "A small, regular window of time can take you a long way.",
-    key: "pace",
-    options: [
-      { value: "15", label: "A few minutes", description: "About 15 minutes a week", symbol: "◷" },
-      { value: "30", label: "A little breathing room", description: "About 30 minutes a week", symbol: "◷" },
-      { value: "60", label: "I’m ready to dive in", description: "About an hour a week", symbol: "◷" },
-    ],
+    id: "byzantine", name: "Byzantine art", period: "c. 330–1453", region: "Eastern Mediterranean",
+    summary: "Glowing mosaics and icons brought spiritual stories into richly decorated churches across the Byzantine world.",
+    artists: "The mosaicists of Ravenna · Icon painters · Unknown makers",
+    work: "Empress Theodora and Her Attendants", artist: "Unknown mosaicists", file: "Empress_Theodora_mosaic.jpg",
+    look: ["patterns", "color", "balanced"], mood: ["serene", "mysterious", "reflective"],
+    story: ["myths", "power", "community"], material: ["tempera", "mixed"], process: ["decorative", "precise"],
+    learning: ["look", "read", "visit"], notice: "See how gold backgrounds and repeated patterns make figures feel otherworldly.",
+    materials: "Glass and gold tesserae, tempera, wood panels, and carved ivory.",
+    resource: "https://smarthistory.org/byzantine-art/"
+  },
+  {
+    id: "gothic", name: "Gothic art", period: "c. 1140–1500", region: "Europe",
+    summary: "Pointed arches, jewel-like windows, and expressive figures transformed churches into spaces full of color and light.",
+    artists: "Abbot Suger · Master craftsmen · Unknown makers",
+    work: "The South Rose Window, Chartres Cathedral", artist: "Unknown glassmakers", file: "Chartres_Cathedral_South_Rose_Window.jpg",
+    look: ["color", "patterns", "monumental"], mood: ["serene", "mysterious", "joyful"],
+    story: ["myths", "community", "power"], material: ["mixed", "stone"], process: ["decorative", "monumental"],
+    learning: ["look", "read", "visit"], notice: "Look through the colored glass: light itself becomes part of the artwork.",
+    materials: "Stained glass, stone, wood, gold leaf, and tempera.",
+    resource: "https://smarthistory.org/gothic-art/"
+  },
+  {
+    id: "renaissance", name: "Renaissance", period: "c. 1400–1600", region: "Europe",
+    summary: "Artists and thinkers revived classical ideas and experimented with perspective, anatomy, and new ways to tell human stories.",
+    artists: "Sandro Botticelli · Leonardo da Vinci · Sofonisba Anguissola",
+    work: "The Birth of Venus", artist: "Sandro Botticelli", file: "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    look: ["people", "balanced", "color"], mood: ["serene", "joyful", "reflective"],
+    story: ["myths", "power", "daily"], material: ["tempera", "oil"], process: ["precise", "decorative"],
+    learning: ["look", "read", "watch", "visit"], notice: "Trace the lines that guide your eye across the figures and landscape.",
+    materials: "Tempera and oil on wood, fresco, marble, and bronze.",
+    resource: "https://smarthistory.org/renaissance-art-in-europe/"
+  },
+  {
+    id: "baroque", name: "Baroque", period: "c. 1600–1750", region: "Europe and the Americas",
+    summary: "Bold movement, theatrical light, and intense feeling pull the viewer straight into the heart of a scene.",
+    artists: "Artemisia Gentileschi · Caravaggio · Rembrandt van Rijn",
+    work: "The Calling of Saint Matthew", artist: "Caravaggio", file: "The_Calling_of_Saint_Matthew-Caravaggio_(1599-1600).jpg",
+    look: ["dramatic", "people", "color"], mood: ["dramatic", "mysterious", "reflective"],
+    story: ["myths", "power", "daily"], material: ["oil"], process: ["layered", "energetic"],
+    learning: ["look", "read", "watch", "visit"], notice: "Find the beam of light. Follow it to the person whose story is changing.",
+    materials: "Oil paint on canvas, with rich shadows and luminous highlights.",
+    resource: "https://smarthistory.org/baroque-art-in-europe/"
+  },
+  {
+    id: "rococo", name: "Rococo", period: "c. 1720–1780", region: "Europe",
+    summary: "Elegant, playful scenes filled with pastel color, intricate ornament, and the pleasures of intimate social life.",
+    artists: "Jean-Honoré Fragonard · Élisabeth Vigée Le Brun · François Boucher",
+    work: "The Swing", artist: "Jean-Honoré Fragonard", file: "The_Swing_(Fragonard).jpg",
+    look: ["color", "patterns", "energetic"], mood: ["playful", "joyful", "serene"],
+    story: ["daily", "myths", "power"], material: ["oil"], process: ["decorative", "loose"],
+    learning: ["look", "read", "watch"], notice: "Spot the tiny details and curving lines that give the scene its lightness.",
+    materials: "Oil paint, pastel, decorative sculpture, and gilded interiors.",
+    resource: "https://smarthistory.org/rococo/"
+  },
+  {
+    id: "neoclassicism", name: "Neoclassicism", period: "c. 1760–1830", region: "Europe and the Americas",
+    summary: "Inspired by ancient art, Neoclassical artists used clear shapes and serious stories to reflect on ideals and public life.",
+    artists: "Jacques-Louis David · Angelica Kauffman · Antonio Canova",
+    work: "Oath of the Horatii", artist: "Jacques-Louis David", file: "Jacques-Louis_David_-_Oath_of_the_Horatii.jpg",
+    look: ["balanced", "shapes", "people"], mood: ["dramatic", "reflective", "serene"],
+    story: ["power", "myths", "community"], material: ["oil", "stone"], process: ["precise", "monumental"],
+    learning: ["look", "read", "watch", "visit"], notice: "Notice the strong geometry and how each gesture serves the story.",
+    materials: "Smooth oil paint, marble sculpture, and carefully controlled drawing.",
+    resource: "https://smarthistory.org/neoclassicism/"
+  },
+  {
+    id: "romanticism", name: "Romanticism", period: "c. 1780–1850", region: "Europe and the Americas",
+    summary: "Sublime landscapes, dramatic events, and powerful emotions put imagination and individual experience at the center.",
+    artists: "J. M. W. Turner · Caspar David Friedrich · Eugène Delacroix",
+    work: "Wanderer above the Sea of Fog", artist: "Caspar David Friedrich", file: "Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpg",
+    look: ["nature", "color", "monumental"], mood: ["reflective", "mysterious", "dramatic"],
+    story: ["nature", "power", "myths"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
+    learning: ["look", "read", "watch"], notice: "Imagine standing where the figure stands. What can you see, and what stays hidden?",
+    materials: "Oil paint and watercolor, often with expressive skies and sweeping landscapes.",
+    resource: "https://smarthistory.org/romanticism/"
+  },
+  {
+    id: "realism", name: "Realism", period: "c. 1840–1880", region: "Europe",
+    summary: "Realist artists turned their attention to ordinary people and contemporary life, treating everyday subjects as worthy of art.",
+    artists: "Gustave Courbet · Rosa Bonheur · Jean-François Millet",
+    work: "The Gleaners", artist: "Jean-François Millet", file: "Jean-François_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    look: ["daily", "people", "earthy"], mood: ["reflective", "serene", "dramatic"],
+    story: ["daily", "community", "power"], material: ["oil"], process: ["layered", "monumental"],
+    learning: ["look", "read", "watch", "visit"], notice: "Look at the workers’ gestures and what the painting asks you to value.",
+    materials: "Oil paint on canvas, with grounded color and carefully observed detail.",
+    resource: "https://smarthistory.org/realism/"
+  },
+  {
+    id: "impressionism", name: "Impressionism", period: "c. 1860s–1880s", region: "France",
+    summary: "Artists painted modern life and the fleeting effects of light, often working outdoors with quick, visible brushstrokes.",
+    artists: "Berthe Morisot · Claude Monet · Edgar Degas",
+    work: "Impression, Sunrise", artist: "Claude Monet", file: "Claude_Monet,_Impression,_soleil_levant.jpg",
+    look: ["color", "nature", "loose"], mood: ["serene", "playful", "reflective"],
+    story: ["nature", "daily", "community"], material: ["oil", "watercolor"], process: ["loose", "energetic"],
+    learning: ["look", "watch", "visit", "listen"], notice: "Stand back to see the scene, then move close to meet each brushstroke.",
+    materials: "Oil paint on canvas, often in quick strokes made in changing light.",
+    resource: "https://smarthistory.org/impressionism/"
+  },
+  {
+    id: "post-impressionism", name: "Post-Impressionism", period: "c. 1886–1905", region: "Europe",
+    summary: "Artists took Impressionist color and freedom in more personal directions, using structure, symbolism, and feeling in new ways.",
+    artists: "Paul Cézanne · Vincent van Gogh · Georges Seurat",
+    work: "The Starry Night", artist: "Vincent van Gogh", file: "Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    look: ["color", "shapes", "energetic"], mood: ["reflective", "dramatic", "mysterious"],
+    story: ["nature", "inner", "daily"], material: ["oil"], process: ["loose", "layered"],
+    learning: ["look", "read", "watch"], notice: "Follow the marks: do they describe the night, or how the night feels?",
+    materials: "Oil paint, with personal color and distinctive brushwork.",
+    resource: "https://smarthistory.org/post-impressionism/"
+  },
+  {
+    id: "art-nouveau", name: "Art Nouveau", period: "c. 1890–1910", region: "Europe and beyond",
+    summary: "An international style brought art into daily life through flowing lines, botanical forms, architecture, and decorative design.",
+    artists: "Alphonse Mucha · Aubrey Beardsley · Hector Guimard",
+    work: "The Kiss", artist: "Gustav Klimt", file: "Gustav_Klimt_-_The_Kiss_-_Google_Art_Project.jpg",
+    look: ["patterns", "color", "nature"], mood: ["playful", "serene", "joyful"],
+    story: ["daily", "inner", "community"], material: ["mixed", "oil"], process: ["decorative", "layered"],
+    learning: ["look", "read", "visit"], notice: "Trace the sinuous lines and compare the patterns around each figure.",
+    materials: "Oil, gold leaf, printmaking, stained glass, and architectural metalwork.",
+    resource: "https://www.vam.ac.uk/articles/art-nouveau-an-introduction"
+  },
+  {
+    id: "fauvism", name: "Fauvism", period: "c. 1905–1910", region: "France",
+    summary: "Fauvist painters let vivid, sometimes unexpected color take the lead, choosing expression over realistic description.",
+    artists: "Henri Matisse · André Derain · Kees van Dongen",
+    work: "Woman with a Hat", artist: "Henri Matisse", file: "Henri_Matisse_-_Woman_with_a_Hat_-_Google_Art_Project.jpg",
+    look: ["color", "shapes", "bold"], mood: ["playful", "joyful", "dramatic"],
+    story: ["daily", "people", "inner"], material: ["oil"], process: ["loose", "experimental"],
+    learning: ["look", "watch", "hands-on"], notice: "Look past the colors that describe things and notice how they make you feel.",
+    materials: "Oil paint in bold, unmixed color and expressive brushwork.",
+    resource: "https://www.moma.org/collection/terms/28"
+  },
+  {
+    id: "cubism", name: "Cubism", period: "c. 1907–1914", region: "France and Spain",
+    summary: "Cubist artists broke subjects into geometric forms and showed several viewpoints at once, asking what a picture can hold.",
+    artists: "Georges Braque · Juan Gris · Pablo Picasso",
+    work: "Still Life with Guitar, Book, and Newspaper", artist: "Juan Gris", file: "Stilleben_mit_Gitarre,_Buch_und_Zeitung_-_Juan_Gris_(Kunstmuseum_Basel).jpg",
+    look: ["shapes", "patterns", "balanced"], mood: ["mysterious", "playful", "reflective"],
+    story: ["daily", "inner", "community"], material: ["oil", "mixed"], process: ["layered", "experimental"],
+    learning: ["look", "read", "compare"], notice: "Find a familiar object. How many different viewpoints can you spot?",
+    materials: "Oil paint, paper collage, charcoal, and layered mixed media.",
+    resource: "https://smarthistory.org/cubism/"
+  },
+  {
+    id: "expressionism", name: "Expressionism", period: "c. 1905–1930", region: "Northern Europe",
+    summary: "Artists bent color, shape, and perspective to make inner feelings visible rather than simply copying the world.",
+    artists: "Ernst Ludwig Kirchner · Käthe Kollwitz · Edvard Munch",
+    work: "The Scream", artist: "Edvard Munch", file: "Edvard-Munch-The-Scream.jpg",
+    look: ["color", "bold", "energetic"], mood: ["dramatic", "mysterious", "reflective"],
+    story: ["inner", "daily", "community"], material: ["oil", "print"], process: ["loose", "experimental"],
+    learning: ["look", "read", "watch", "listen"], notice: "Notice how the landscape and the figure seem to share the same feeling.",
+    materials: "Oil and tempera paint, woodcuts, lithography, and expressive drawing.",
+    resource: "https://smarthistory.org/expressionism/"
+  },
+  {
+    id: "symbolism", name: "Symbolism", period: "c. 1880s–1910s", region: "Europe",
+    summary: "Symbolist artists turned inward, using dreamlike images, myth, and personal symbols to make invisible ideas feel real.",
+    artists: "Gustave Moreau · Odilon Redon · Fernand Khnopff",
+    work: "The Cyclops", artist: "Odilon Redon", file: "Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
+    look: ["dreamlike", "shapes", "color"], mood: ["mysterious", "playful", "reflective"],
+    story: ["dreams", "inner", "myths"], material: ["oil", "mixed"], process: ["precise", "experimental"],
+    learning: ["look", "read", "watch", "listen"], notice: "Describe the scene as if it were a dream. Which detail feels like a symbol?",
+    materials: "Oil paint, collage, photography, film, and unexpected combinations.",
+    resource: "https://smarthistory.org/surrealism/"
   },
 ];
 
-const movements = [
+const questions = [
   {
-    name: "Impressionism", period: "1860s–1880s", era: "nineteenth", lenses: ["color", "everyday"],
-    summary: "Artists chased fleeting light and modern life, painting what a moment felt like rather than every detail.",
-    artists: "Claude Monet · Berthe Morisot · Edgar Degas",
+    category: "LOOK", key: "look", title: "What catches your eye first?",
+    subtitle: "Choose the visual quality you find yourself leaning toward.",
+    options: [
+      ["color", "Unexpected color", "A palette that sets the whole mood", "◉"],
+      ["people", "People & gestures", "Faces, bodies, and little human moments", "◌"],
+      ["patterns", "Patterns & details", "Repeating marks, ornaments, things to discover", "✳"],
+      ["nature", "The natural world", "Weather, landscapes, plants, and light", "☼"],
+      ["shapes", "Shape & structure", "Geometry, perspective, and how things fit", "◇"],
+    ],
   },
   {
-    name: "Renaissance", period: "14th–16th c.", era: "renaissance", lenses: ["ideas", "people"],
-    summary: "A flourishing of art, science, and humanist thought reshaped how artists pictured the world and our place in it.",
-    artists: "Sandro Botticelli · Leonardo da Vinci · Sofonisba Anguissola",
+    category: "LOOK", key: "look", title: "Which kind of composition feels right?",
+    subtitle: "Imagine stepping into the picture. What would you like to find?",
+    options: [
+      ["balanced", "Calm & balanced", "A clear arrangement that lets me settle in", "▦"],
+      ["energetic", "In motion", "Swirling marks, a lively scene, somewhere to follow", "↗"],
+      ["dreamlike", "A little unreal", "A familiar world with one surprising twist", "☾"],
+      ["bold", "Big & bold", "Strong colors or shapes that stop me in my tracks", "⬟"],
+      ["daily", "A slice of life", "An ordinary moment worth a closer look", "⌂"],
+    ],
   },
   {
-    name: "Surrealism", period: "1920s–1940s", era: "modern", lenses: ["ideas", "form"],
-    summary: "Dreams, chance, and the unconscious opened strange new doors beyond what reason could explain.",
-    artists: "Leonora Carrington · René Magritte · Remedios Varo",
+    category: "MOOD", key: "mood", title: "What mood would you spend time in?",
+    subtitle: "There’s no need to explain it. Pick the atmosphere you’re drawn to.",
+    options: [
+      ["serene", "Quiet & luminous", "Room to pause, breathe, and look", "☼"],
+      ["dramatic", "Theatrical & intense", "Strong emotion and a little tension", "✦"],
+      ["playful", "Witty & light", "A sense of humor or an unexpected detail", "✳"],
+      ["mysterious", "Strange & mysterious", "A story that leaves a few things unsaid", "☾"],
+      ["reflective", "Thoughtful & still", "A picture that stays with me afterward", "◌"],
+    ],
   },
   {
-    name: "Ancient Egyptian art", period: "c. 3000–30 BCE", era: "ancient", lenses: ["ideas", "people"],
-    summary: "Images made for life, death, and devotion followed a rich visual language built to endure for eternity.",
-    artists: "The artisans of Deir el-Medina · Thutmose · Unknown makers",
+    category: "MOOD", key: "story", title: "What sort of story pulls you in?",
+    subtitle: "Think about the subjects you like to notice in art, books, or film.",
+    options: [
+      ["myths", "Myths & legends", "Ancient stories, symbols, and larger-than-life characters", "✧"],
+      ["daily", "Everyday life", "People at home, at work, and out in the world", "⌂"],
+      ["power", "Power & change", "Who gets seen, remembered, or represented", "⚑"],
+      ["nature", "People & nature", "Our place in landscapes and the living world", "❋"],
+      ["inner", "Inner worlds", "Dreams, feelings, memory, and imagination", "☾"],
+      ["community", "Shared life", "Rituals, celebration, and belonging", "◎"],
+    ],
   },
   {
-    name: "Contemporary art", period: "1970s–today", era: "contemporary", lenses: ["form", "ideas"],
-    summary: "Artists use all kinds of materials and media to question, reimagine, and respond to the world we share.",
-    artists: "Yayoi Kusama · El Anatsui · Kara Walker",
+    category: "MATERIALS", key: "material", title: "Which surface would you like to explore?",
+    subtitle: "Materials change how an artwork feels. Which would you reach for?",
+    options: [
+      ["oil", "Oil paint", "Rich color, layered detail, luminous shadows", "▰"],
+      ["watercolor", "Watercolor", "Transparent washes and edges that drift", "≈"],
+      ["tempera", "Fresco & tempera", "Matte color, painted walls, and panels", "▤"],
+      ["stone", "Stone & sculpture", "Weight, touch, carving, and form in space", "◇"],
+      ["print", "Print & drawing", "Lines, impressions, and repeatable marks", "〰"],
+      ["mixed", "Mixed materials", "Unexpected surfaces, collage, and combinations", "✳"],
+    ],
   },
   {
-    name: "Post-Impressionism", period: "1880s–early 1900s", era: "nineteenth", lenses: ["color", "form"],
-    summary: "Artists took Impressionism’s color and freedom in more personal directions, building new worlds from feeling and form.",
-    artists: "Vincent van Gogh · Paul Cézanne · Georges Seurat",
+    category: "MATERIALS", key: "process", title: "What kind of making do you admire?",
+    subtitle: "Think about the artist’s hand and the time you can feel in a work.",
+    options: [
+      ["precise", "Carefully observed", "Tiny choices and a patient eye", "⌕"],
+      ["loose", "Loose & expressive", "Brushstrokes that feel alive and visible", "〰"],
+      ["decorative", "Decorative & detailed", "Ornament and craft worth lingering over", "✺"],
+      ["layered", "Built up in layers", "Fragments, textures, and surprising depth", "▧"],
+      ["experimental", "Rule-breaking", "An artist trying something no one expects", "↗"],
+      ["monumental", "Made for a big space", "Works designed to change a room or a city", "⬟"],
+    ],
   },
   {
-    name: "Cubism", period: "1907–1914", era: "modern", lenses: ["form", "ideas"],
-    summary: "By showing several viewpoints at once, Cubist artists asked us to rethink what a picture can hold.",
-    artists: "Pablo Picasso · Georges Braque · Juan Gris",
+    category: "HOW YOU LIKE TO LEARN", key: "learning", title: "What’s your favorite way to learn?",
+    subtitle: "Pick the format you’re most likely to come back to.",
+    options: [
+      ["look", "Explore images", "Zoom in, compare, and follow what I notice", "◉"],
+      ["read", "Read a good story", "Short, clear writing I can take at my own pace", "≋"],
+      ["watch", "Watch & listen", "A friendly voice or video to guide the way", "▷"],
+      ["listen", "Listen on the go", "A podcast or audio tour in my own time", "♫"],
+      ["visit", "Go see it in person", "Museums, galleries, and the real scale of a work", "⌖"],
+    ],
   },
   {
-    name: "Baroque", period: "17th century", era: "renaissance", lenses: ["color", "people"],
-    summary: "Theatrical light, movement, and emotion brought viewers right into the drama of a scene.",
-    artists: "Artemisia Gentileschi · Rembrandt van Rijn · Diego Velázquez",
-  },
-  {
-    name: "Impressionism", period: "1860s–1880s", era: "surprise", lenses: ["color", "everyday"],
-    summary: "A vivid first stop: follow artists who caught sunlight, city life, and the beauty of a passing moment.",
-    artists: "Claude Monet · Berthe Morisot · Edgar Degas",
+    category: "HOW YOU LIKE TO LEARN", key: "learning", title: "How do you like a new subject to unfold?",
+    subtitle: "We’ll shape the first steps around the way your curiosity works.",
+    options: [
+      ["bite-size", "A little at a time", "Small discoveries without a big time commitment", "◷"],
+      ["guided", "Show me the big picture", "A helpful guide to connect the dots", "↗"],
+      ["compare", "Let me compare", "Put two works side by side and I’ll find a thread", "⇄"],
+      ["hands-on", "Give me something to try", "Sketch, make, or notice something in my own world", "✎"],
+      ["solo", "Let me follow my curiosity", "An open path with plenty of room to wander", "✳"],
+    ],
   },
 ];
 
 const resources = [
-  {
-    type: "Explore a collection",
-    title: "The Met: Heilbrunn Timeline",
-    description: "A wide-ranging, illustrated guide connecting art across time and place.",
-    url: "https://www.metmuseum.org/toah/",
-    formats: ["look", "mix"],
-  },
-  {
-    type: "Learn through looking",
-    title: "Smarthistory",
-    description: "Accessible essays and close-looking guides made by art historians.",
-    url: "https://smarthistory.org/",
-    formats: ["read", "look", "mix"],
-  },
-  {
-    type: "Watch & discover",
-    title: "Khan Academy: Art History",
-    description: "Free video lessons that make artworks and their context approachable.",
-    url: "https://www.khanacademy.org/humanities/art-history",
-    formats: ["watch", "mix"],
-  },
-  {
-    type: "Take a closer look",
-    title: "MoMA: Art terms & ideas",
-    description: "Short introductions to modern and contemporary art, artists, and ideas.",
-    url: "https://www.moma.org/learn/moma_learning/",
-    formats: ["look", "read"],
-  },
+  { title: "Smarthistory", type: "Museum-quality essays", description: "Accessible introductions and close-looking guides made by art historians.", url: "https://smarthistory.org/", formats: ["look", "read", "guided", "compare"] },
+  { title: "Khan Academy: Art History", type: "Videos & guided lessons", description: "Free video lessons that connect artworks to the people and ideas around them.", url: "https://www.khanacademy.org/humanities/art-history", formats: ["watch", "guided", "bite-size"] },
+  { title: "The Met: Heilbrunn Timeline", type: "Explore a collection", description: "An illustrated, global guide to art through time and place.", url: "https://www.metmuseum.org/toah/", formats: ["look", "read", "compare", "solo"] },
+  { title: "The Getty: Art & Ideas", type: "Listen & discover", description: "Museum stories and perspectives for curious listeners and visitors.", url: "https://www.getty.edu/art/", formats: ["listen", "visit", "solo"] },
 ];
 
-const answers = {};
+const answers = [];
 let currentQuestion = 0;
-
-const quizView = document.querySelector("#quiz");
-const resultsView = document.querySelector("#results");
-const homeSections = [...document.querySelectorAll("body > header, body > main, body > footer.site-footer")];
+const pageSections = [...document.querySelectorAll(".page")];
 const questionContent = document.querySelector("#question-content");
 const nextButton = document.querySelector("#next-button");
 const backButton = document.querySelector("#back-button");
 
-function showQuiz() {
-  homeSections.forEach((section) => { section.hidden = true; });
-  resultsView.hidden = true;
-  quizView.hidden = false;
-  document.body.classList.add("is-immersed");
-  currentQuestion = 0;
-  renderQuestion();
+function artworkUrl(file, width = 1100) {
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replaceAll(" ", "_"))}?width=${width}`;
+}
+
+function artworkIllustration(movement) {
+  const palettes = [
+    ["#381313", "#d9a83b", "#2f5b69", "#e7d19a"], ["#4c2117", "#d27b46", "#e8c077", "#335154"],
+    ["#253d43", "#d6a64a", "#b25238", "#f0d7a1"], ["#39224e", "#d8b64c", "#47818b", "#f4d988"],
+    ["#1d4560", "#efd073", "#be4831", "#c7dce0"], ["#274c37", "#d7a645", "#b94833", "#e5d6a6"],
+    ["#341516", "#d9a642", "#9d372b", "#e9c695"], ["#63455b", "#e6b486", "#ad5548", "#f1dba7"],
+    ["#3c5664", "#d8c49c", "#b45636", "#e9dfc3"], ["#193744", "#d4a84e", "#648c8b", "#efe0bd"],
+    ["#4b3224", "#b37a42", "#758257", "#e0cba6"], ["#163f4b", "#ec9c38", "#537e65", "#e6cf9b"],
+    ["#18374f", "#e46c35", "#e6bd52", "#d9d4af"], ["#274337", "#dbb953", "#b34c37", "#e6d6aa"],
+    ["#9a2c25", "#f0c431", "#277553", "#f0d3a0"], ["#40345a", "#d4a352", "#9d4335", "#e8d1a0"],
+    ["#182c4e", "#e6ae3b", "#b64031", "#e9d4a8"], ["#24545a", "#d9aa67", "#80649b", "#ecd9a7"],
+  ];
+  const index = Math.max(0, movements.indexOf(movement));
+  const [dark, warm, accent, light] = palettes[index] || palettes[0];
+  const variation = index % 3;
+  const composition = variation === 0
+    ? `<path d="M0 520 Q210 430 405 520 T810 510 T1200 500 V720 H0Z" fill="${accent}"/><path d="M175 720 V315 Q175 180 335 180 Q495 180 495 315 V720Z" fill="${dark}"/><circle cx="850" cy="205" r="115" fill="${warm}"/><path d="M600 720 L790 370 L980 720Z" fill="${light}" opacity=".72"/>`
+    : variation === 1
+      ? `<circle cx="390" cy="315" r="150" fill="${warm}"/><path d="M0 555 Q220 475 430 565 T850 540 T1200 560 V720 H0Z" fill="${dark}"/><path d="M390 450 C290 475 260 555 245 720 H570 C550 565 520 475 390 450Z" fill="${accent}"/><path d="M760 720 Q795 360 970 300 Q1090 380 1120 720Z" fill="${light}" opacity=".78"/>`
+      : `<path d="M0 150 Q210 250 400 135 T800 155 T1200 120 V315 Q980 415 760 305 T350 345 T0 310Z" fill="${warm}"/><path d="M0 405 Q210 300 410 420 T810 400 T1200 430 V720 H0Z" fill="${accent}"/><circle cx="820" cy="290" r="145" fill="${light}" opacity=".84"/><path d="M190 720 L360 360 L535 720Z" fill="${dark}"/>`;
+  const marks = Array.from({ length: 11 }, (_, mark) => {
+    const x = 70 + ((mark * 113 + index * 37) % 1060);
+    const y = 55 + ((mark * 71 + index * 23) % 600);
+    const radius = 4 + ((mark + index) % 9);
+    return `<circle cx="${x}" cy="${y}" r="${radius}" fill="${light}" opacity=".48"/>`;
+  }).join("");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="${dark}"/><stop offset="1" stop-color="${accent}"/></linearGradient></defs><rect width="1200" height="720" fill="url(#bg)"/>${composition}${marks}<path d="M0 590 Q260 530 500 605 T920 575 T1200 610" fill="none" stroke="${light}" stroke-width="5" opacity=".48"/><path d="M40 50H1160V670H40Z" fill="none" stroke="${light}" stroke-width="2" opacity=".38"/></svg>`;
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function filePageUrl(file) {
+  return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replaceAll(" ", "_"))}`;
+}
+
+function setArtworkFallback(image) {
+  image.onerror = null;
+  const movement = movements.find((item) => item.id === image.dataset.artworkId) || movements.find((item) => item.id === "impressionism");
+  image.src = artworkIllustration(movement);
+  image.classList.add("image-fallback");
+  image.alt = `Illustrative artwork inspired by ${movement.name}`;
+}
+
+function showPage(id) {
+  pageSections.forEach((section) => { section.hidden = section.id !== id; });
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function showHome() {
-  quizView.hidden = true;
-  resultsView.hidden = true;
-  homeSections.forEach((section) => { section.hidden = false; });
-  document.body.classList.remove("is-immersed");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  showPage("home");
+}
+
+function renderBrowse() {
+  const search = document.querySelector("#movement-search");
+  const query = search.value.trim().toLowerCase();
+  const filtered = movements.filter((movement) =>
+    [movement.name, movement.period, movement.region, movement.artists].join(" ").toLowerCase().includes(query)
+  );
+  document.querySelector("#movement-count").textContent = `${filtered.length} ${filtered.length === 1 ? "movement" : "movements"}`;
+  document.querySelector("#browse-grid").innerHTML = filtered.map((movement, index) => `
+    <button class="movement-card browse-card" type="button" data-movement="${movement.id}" aria-label="Learn about ${movement.name}">
+      <span class="card-image">
+        <img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 700)}" alt="${movement.work}, by ${movement.artist}" loading="${index < 6 ? "eager" : "lazy"}" onerror="setArtworkFallback(this)" />
+        <span class="card-number">${String(movements.indexOf(movement) + 1).padStart(2, "0")}</span>
+      </span>
+      <span class="movement-period">${movement.period} <span>${movement.region}</span></span>
+      <span class="movement-card-title">${movement.name}</span>
+      <span class="movement-card-caption">${movement.work} · ${movement.artist}</span>
+      <span class="card-link">Step inside <span aria-hidden="true">↗</span></span>
+    </button>
+  `).join("") || `<p class="empty-search">No movements match that search. Try an artist or another word.</p>`;
+  document.querySelectorAll("[data-movement]").forEach((button) => {
+    button.addEventListener("click", () => showMovement(button.dataset.movement));
+  });
+}
+
+function showMovement(id) {
+  const movement = movements.find((item) => item.id === id);
+  if (!movement) return;
+  document.querySelector("#detail-content").innerHTML = `
+    <article class="movement-detail">
+      <div class="detail-copy">
+        <p class="eyebrow">${movement.region} · ${movement.period}</p>
+        <h1 id="detail-title">${movement.name}</h1>
+        <p class="detail-summary">${movement.summary}</p>
+        <div class="detail-fact"><span>ARTISTS TO MEET</span><p>${movement.artists}</p></div>
+        <div class="detail-fact"><span>WHAT TO NOTICE</span><p>${movement.notice}</p></div>
+        <div class="detail-fact"><span>MATERIALS & MAKING</span><p>${movement.materials}</p></div>
+        <a class="button button-gold" href="${movement.resource}" target="_blank" rel="noopener noreferrer">Explore the movement <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="detail-artwork">
+        <img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 1500)}" alt="${movement.work}, by ${movement.artist}" onerror="setArtworkFallback(this)" />
+        <figcaption><strong>${movement.work}</strong><span>${movement.artist}</span><a href="${filePageUrl(movement.file)}" target="_blank" rel="noopener noreferrer">Image source & details ↗</a></figcaption>
+      </figure>
+    </article>
+    <div class="detail-next">
+      <p class="eyebrow">KEEP FOLLOWING YOUR EYE</p>
+      <p>You don’t have to study this in order. Pick another door, or let your interests make you a path.</p>
+      <button class="button button-outline" data-start-quiz>Find my matches <span aria-hidden="true">↗</span></button>
+    </div>`;
+  document.querySelectorAll("#detail-content [data-start-quiz]").forEach((button) => button.addEventListener("click", showQuiz));
+  showPage("movement-detail");
+}
+
+function showQuiz() {
+  currentQuestion = 0;
+  showPage("quiz");
+  renderQuestion();
 }
 
 function renderQuestion() {
@@ -166,27 +428,26 @@ function renderQuestion() {
   document.querySelector("#progress-percent").textContent = `${percent}%`;
   document.querySelector("#progress-fill").style.width = `${percent}%`;
   backButton.disabled = currentQuestion === 0;
-  nextButton.disabled = !answers[question.key];
+  nextButton.disabled = !answers[currentQuestion];
   nextButton.innerHTML = currentQuestion === questions.length - 1
-    ? 'Create my path <span aria-hidden="true">↗</span>'
+    ? 'Show me my path <span aria-hidden="true">↗</span>'
     : 'Continue <span aria-hidden="true">→</span>';
-
   questionContent.innerHTML = `
-    <p class="question-kicker">${question.kicker}</p>
-    <h1 class="question-title" id="quiz-title">${question.title}</h1>
+    <div class="question-meta"><span>${question.category}</span><span>QUESTION 0${step}</span></div>
+    <h2 class="question-title">${question.title}</h2>
     <p class="question-subtitle">${question.subtitle}</p>
     <div class="choices-grid" role="group" aria-label="${question.title}">
-      ${question.options.map((option) => `
-        <button class="choice-card" type="button" aria-pressed="${answers[question.key] === option.value}" data-answer="${option.value}">
-          <span class="choice-symbol" aria-hidden="true">${option.symbol}</span>
-          <span><span class="choice-label">${option.label}</span><span class="choice-description">${option.description}</span></span>
+      ${question.options.map(([value, label, description, symbol]) => `
+        <button class="choice-card" type="button" aria-pressed="${answers[currentQuestion] === value}" data-answer="${value}">
+          <span class="choice-symbol" aria-hidden="true">${symbol}</span>
+          <span><span class="choice-label">${label}</span><span class="choice-description">${description}</span></span>
+          <span class="choice-check" aria-hidden="true">✓</span>
         </button>
       `).join("")}
     </div>`;
-
   questionContent.querySelectorAll("[data-answer]").forEach((button) => {
     button.addEventListener("click", () => {
-      answers[question.key] = button.dataset.answer;
+      answers[currentQuestion] = button.dataset.answer;
       questionContent.querySelectorAll("[data-answer]").forEach((choice) => {
         choice.setAttribute("aria-pressed", String(choice === button));
       });
@@ -195,149 +456,126 @@ function renderQuestion() {
   });
 }
 
-function getRecommendations() {
-  const era = answers.era === "surprise" ? "surprise" : answers.era;
-  const scored = movements.map((movement, index) => {
-    let score = movement.lenses.includes(answers.lens) ? 2 : 0;
-    if (movement.era === era) score += 4;
-    if (answers.era === "surprise" && movement.era === "surprise") score += 4;
-    return { ...movement, score, originalIndex: index };
-  });
-  const matches = scored.sort((a, b) => b.score - a.score || a.originalIndex - b.originalIndex);
-  const selected = matches.slice(0, 3);
-  if (new Set(selected.map((movement) => movement.name)).size < 3) {
-    const seen = new Set();
-    return matches.filter((movement) => {
-      if (seen.has(movement.name)) return false;
-      seen.add(movement.name);
-      return true;
-    }).slice(0, 3);
-  }
-  return selected;
+function recommendations() {
+  return movements.map((movement, index) => {
+    let score = 0;
+    questions.forEach((question, questionIndex) => {
+      const tags = movement[question.key] || [];
+      if (tags.includes(answers[questionIndex])) score += question.key === "learning" ? 1 : 2;
+    });
+    return { movement, score, index };
+  }).sort((a, b) => b.score - a.score || a.index - b.index)
+    .slice(0, 3)
+    .map(({ movement }) => movement);
 }
 
-function getPaceLabel() {
-  return { 15: "15 minutes", 30: "30 minutes", 60: "1 hour" }[answers.pace];
+function learningResources() {
+  const selected = answers.filter((answer, index) => questions[index].key === "learning");
+  return [...resources].sort((a, b) =>
+    b.formats.filter((format) => selected.includes(format)).length -
+    a.formats.filter((format) => selected.includes(format)).length
+  ).slice(0, 3);
 }
 
-function getWeekPlans(recommended) {
-  const first = recommended[0];
-  const second = recommended[1];
-  const third = recommended[2];
+function roadmapFor(matches) {
+  const [first, second, third] = matches;
   return [
-    { title: `Meet ${first.name}`, detail: `Begin with one artwork from ${first.name}. Notice what your eye finds before reading its story.` },
-    { title: `Look a little closer`, detail: `Explore ${first.artists.split(" · ")[0]} and one more artist. Compare the choices they make.` },
-    { title: `Follow a new thread`, detail: `Step into ${second.name}. What feels connected—and what surprises you?` },
-    { title: `Make it your own`, detail: `Visit ${third.name}. Choose one work to save, sketch, describe, or share with someone.` },
+    { title: "Begin with a close look", movement: first, task: `Spend a few minutes with ${first.work}. Before reading, write down three things you notice.` },
+    { title: "Meet the artist", movement: first, task: `Explore ${first.artist}. What were they making, and what kind of world did they live in?` },
+    { title: "Look for the materials", movement: first, task: `Notice the surface and technique in ${first.work}. What changes when you look up close?` },
+    { title: "Visit a new room", movement: second, task: `Meet ${second.name}. Compare its colors, shapes, or mood with your first movement.` },
+    { title: "Find your own connection", movement: second, task: `Pick an artwork by ${second.artists.split(" · ")[1] || second.artist}. What does it make you wonder?` },
+    { title: "Follow a different thread", movement: third, task: `Explore ${third.name}. Which ideas or materials feel new to you?` },
+    { title: "Make a small collection", movement: third, task: `Choose one artwork from each movement. Save them together and give your collection a name.` },
+    { title: "Keep the door open", movement: first, task: `Return to the artwork that stayed with you. Share it, sketch it, or choose the next movement to explore.` },
   ];
 }
 
 function createResults() {
-  const recommended = getRecommendations();
-  const suggestedResources = [...resources]
-    .sort((a, b) => Number(b.formats.includes(answers.format)) - Number(a.formats.includes(answers.format)))
-    .slice(0, 3);
-  const weeks = getWeekPlans(recommended);
-  const eraLabel = questions[0].options.find((option) => option.value === answers.era)?.label;
-  const lensLabel = questions[1].options.find((option) => option.value === answers.lens)?.label;
-  const formatLabel = questions[2].options.find((option) => option.value === answers.format)?.label;
-
+  const matches = recommendations();
+  const roadmap = roadmapFor(matches);
+  const resourcesForYou = learningResources();
   document.querySelector("#results-content").innerHTML = `
-    <div class="results-content">
-      <section class="results-hero">
-        <p class="eyebrow">YOUR PERSONAL ART HISTORY PATH</p>
-        <h1 id="results-title">Start with what catches your eye.</h1>
-        <p>Your interests in ${lensLabel.toLowerCase()} and ${eraLabel.toLowerCase()} are a lovely place to begin. Here’s a flexible route made for your curiosity—follow it in order, or wander wherever a detail takes you.</p>
-        <div class="interest-chips">
-          <span class="interest-chip">${eraLabel}</span>
-          <span class="interest-chip">${lensLabel}</span>
-          <span class="interest-chip">${formatLabel}</span>
-        </div>
-      </section>
-
-      <section class="results-section" aria-labelledby="movement-heading">
-        <div class="results-section-heading">
-          <div><p class="eyebrow">A FEW PLACES TO BEGIN</p><h2 id="movement-heading">Your art-history matches</h2></div>
-          <p>Three doors. Pick whichever one opens.</p>
-        </div>
-        <div class="movement-grid">
-          ${recommended.map((movement, index) => `
-            <article class="movement-card">
-              <div class="movement-swatch swatch-${index}" aria-hidden="true"></div>
-              <div class="movement-period"><span>${movement.period}</span><span>0${index + 1}</span></div>
-              <h3>${movement.name}</h3>
-              <p>${movement.summary}</p>
-              <div class="artist-line"><strong>Artists to meet:</strong> ${movement.artists}</div>
-            </article>
-          `).join("")}
-        </div>
-      </section>
-
-      <section class="results-section" aria-labelledby="roadmap-heading">
-        <div class="results-section-heading">
-          <div><p class="eyebrow">A GENTLE FIRST MONTH</p><h2 id="roadmap-heading">Your four-week roadmap</h2></div>
-          <p>About ${getPaceLabel()} a week · entirely at your pace</p>
-        </div>
-        <div class="roadmap">
-          ${weeks.map((week, index) => `
-            <article class="roadmap-week">
-              <span class="week-label">WEEK 0${index + 1}</span>
-              <h3>${week.title}</h3>
-              <p>${week.detail}</p>
-              <span class="week-time">↗ ${getPaceLabel()} is plenty</span>
-            </article>
-          `).join("")}
-        </div>
-        <p class="roadmap-note">There’s no test at the end. Just more things to love.</p>
-      </section>
-
-      <section class="results-section" aria-labelledby="resources-heading">
-        <div class="results-section-heading">
-          <div><p class="eyebrow">TRUSTED PLACES TO KEEP GOING</p><h2 id="resources-heading">Good guides, no gatekeeping</h2></div>
-          <p>Free resources from museums and art educators.</p>
-        </div>
-        <div class="resource-list">
-          ${suggestedResources.map((resource) => `
-            <article class="resource-card">
-              <span class="resource-type">${resource.type}</span>
-              <h3>${resource.title}</h3>
-              <p>${resource.description}</p>
-              <a href="${resource.url}" target="_blank" rel="noopener noreferrer">Explore resource <span aria-hidden="true">↗</span></a>
-            </article>
-          `).join("")}
-        </div>
-      </section>
-      <div class="results-actions">
-        <button class="button button-dark" id="restart-button">Make another path <span aria-hidden="true">↻</span></button>
-        <button class="button button-outline" id="home-button">Back to the beginning <span aria-hidden="true">↑</span></button>
+    <div class="results-hero">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL ART HISTORY FIELD GUIDE</p>
+        <h1 id="results-title">A path that starts with <em>your eye.</em></h1>
+        <p>Made around the looks, moods, and materials you picked. Take it one week at a time, skip around, or follow whichever artwork keeps calling you back.</p>
       </div>
-    </div>`;
-  quizView.hidden = true;
-  resultsView.hidden = false;
-  document.body.classList.add("is-immersed");
+      <span class="results-asterisk" aria-hidden="true">✳</span>
+    </div>
+    <section class="results-section">
+      <div class="results-section-heading"><div><p class="eyebrow">THREE DOORS TO OPEN</p><h2>Your movement matches</h2></div><a class="text-link" href="#movements" data-page="movements">Browse all 18 ↗</a></div>
+      <div class="movement-grid result-matches">${matches.map((movement) => `
+        <button class="movement-card browse-card" type="button" data-result-movement="${movement.id}">
+          <span class="card-image"><img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 700)}" alt="${movement.work}, by ${movement.artist}" loading="lazy" onerror="setArtworkFallback(this)" /></span>
+          <span class="movement-period">${movement.period} <span>${movement.region}</span></span>
+          <span class="movement-card-title">${movement.name}</span>
+          <span class="movement-card-caption">${movement.summary}</span>
+          <span class="card-link">Meet the movement <span aria-hidden="true">↗</span></span>
+        </button>`).join("")}
+      </div>
+    </section>
+    <section class="results-section">
+      <div class="results-section-heading"><div><p class="eyebrow">A GENTLE EIGHT-WEEK WANDER</p><h2>Your learning roadmap</h2></div><p>About 20–30 minutes a week · your pace, your rules</p></div>
+      <div class="roadmap">${roadmap.map((week, index) => `
+        <article class="roadmap-week">
+          <span class="week-label">WEEK 0${index + 1}</span>
+          <h3>${week.title}</h3>
+          <p>${week.task}</p>
+          <button class="week-movement" type="button" data-result-movement="${week.movement.id}">${week.movement.name} <span aria-hidden="true">↗</span></button>
+        </article>`).join("")}
+      </div>
+      <p class="roadmap-note">There’s no test at the end. Just more things to love.</p>
+    </section>
+    <section class="results-section">
+      <div class="results-section-heading"><div><p class="eyebrow">GOOD GUIDES, NO GATEKEEPING</p><h2>Places to keep exploring</h2></div><p>Picked to fit your learning style.</p></div>
+      <div class="resource-list">${resourcesForYou.map((resource) => `
+        <article class="resource-card"><span class="resource-type">${resource.type}</span><h3>${resource.title}</h3><p>${resource.description}</p><a href="${resource.url}" target="_blank" rel="noopener noreferrer">Explore resource ↗</a></article>`).join("")}
+      </div>
+    </section>
+    <div class="results-actions"><button class="button button-gold" id="restart-button">Make another path <span aria-hidden="true">↻</span></button><button class="button button-outline" id="results-browse">Explore all movements <span aria-hidden="true">↗</span></button></div>`;
+  document.querySelectorAll("[data-result-movement]").forEach((button) => {
+    button.addEventListener("click", () => showMovement(button.dataset.resultMovement));
+  });
   document.querySelector("#restart-button").addEventListener("click", () => {
-    Object.keys(answers).forEach((key) => delete answers[key]);
+    answers.length = 0;
     showQuiz();
   });
-  document.querySelector("#home-button").addEventListener("click", showHome);
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  document.querySelector("#results-browse").addEventListener("click", () => {
+    renderBrowse();
+    showPage("movements");
+  });
+  showPage("results");
 }
 
+document.querySelectorAll("[data-page]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    if (link.dataset.page === "movements") renderBrowse();
+    showPage(link.dataset.page);
+  });
+});
 document.querySelectorAll("[data-start-quiz]").forEach((button) => button.addEventListener("click", showQuiz));
-document.querySelectorAll("[data-exit-quiz]").forEach((button) => button.addEventListener("click", (event) => {
-  event.preventDefault();
-  showHome();
-}));
-
+document.querySelector("#movement-search").addEventListener("input", renderBrowse);
+document.querySelector("#back-to-movements").addEventListener("click", () => {
+  renderBrowse();
+  showPage("movements");
+});
+document.querySelector("#quiz-exit").addEventListener("click", showHome);
+document.querySelector("#results-home").addEventListener("click", showHome);
+document.querySelector("#retake-button").addEventListener("click", () => {
+  answers.length = 0;
+  showQuiz();
+});
 backButton.addEventListener("click", () => {
   if (currentQuestion > 0) {
     currentQuestion -= 1;
     renderQuestion();
   }
 });
-
 nextButton.addEventListener("click", () => {
-  if (!answers[questions[currentQuestion].key]) return;
+  if (answers[currentQuestion] === undefined) return;
   if (currentQuestion < questions.length - 1) {
     currentQuestion += 1;
     renderQuestion();
@@ -346,7 +584,8 @@ nextButton.addEventListener("click", () => {
   }
 });
 
-document.querySelector("#retake-button").addEventListener("click", () => {
-  Object.keys(answers).forEach((key) => delete answers[key]);
-  showQuiz();
-});
+const posterMovement = movements.find((movement) => movement.id === "impressionism");
+document.querySelector(".poster-artwork").dataset.artworkId = posterMovement.id;
+document.querySelector(".poster-artwork").src = artworkUrl(posterMovement.file, 1600);
+document.querySelector(".poster-artwork").onerror = function () { setArtworkFallback(this); };
+window.setArtworkFallback = setArtworkFallback;

@@ -3,151 +3,103 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f2e9" />
+    <meta name="theme-color" content="#76150f" />
     <meta
       name="description"
-      content="Find your way into art history with a learning path shaped around what you love."
+      content="Find the art history that already fits how you look. Take a short quiz or wander through 18 art movements."
     />
-    <title>Find your palette — an art history path that starts with you</title>
+    <title>Find Your Palette — Begin the sitting</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Find your palette home">
-        <span class="brand-mark" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </span>
-        <span>find your palette</span>
-      </a>
+      <a class="brand" href="#home" data-page="home" aria-label="Find Your Palette home">Find Your Palette<span class="brand-star">✳</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#our-belief">Our approach</a>
-        <button class="button button-dark nav-cta" data-start-quiz>Find my path <span aria-hidden="true">↗</span></button>
+        <a href="#movements" data-page="movements">Movements <span>18</span></a>
+        <button class="button button-gold nav-cta" data-start-quiz>Begin the sitting <span aria-hidden="true">↗</span></button>
       </nav>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> ART HISTORY, ON YOUR TERMS</p>
-          <h1 id="hero-title">A way into art<br />that starts with <em>you.</em></h1>
-          <p class="hero-description">
-            Follow what catches your eye. We’ll turn your interests into a
-            personal path through art history—no timeline required.
-          </p>
-          <button class="button button-dark hero-cta" data-start-quiz>
-            Find your starting point <span aria-hidden="true">↗</span>
-          </button>
-          <div class="hero-footnote">
-            <span class="avatar-stack" aria-hidden="true"><i>✳</i><i>◒</i><i>✦</i></span>
-            <span>A little curiosity is all you need.</span>
+      <section class="page home-page" id="home" aria-labelledby="home-title">
+        <div class="poster">
+          <div class="poster-topline"><span>AN ART HISTORY FIELD GUIDE</span><span>VOL. 01 — FOLLOW YOUR EYE</span></div>
+          <div class="poster-image">
+            <img class="poster-artwork" alt="A detail from a painting in the public-domain collection" />
+            <div class="poster-image-wash"></div>
+            <div class="poster-title">Find Your<br />Palette</div>
+            <button class="button button-gold poster-cta" data-start-quiz>Begin the sitting <span aria-hidden="true">↗</span></button>
+            <p class="poster-tagline" id="home-title">Find the art history that<br />already fits how you look.</p>
+            <span class="poster-annotation">START ANYWHERE. LOOK CLOSER.</span>
+          </div>
+          <div class="poster-bottomline"><span>A SMALL QUIZ. A VERY BIG STORY.</span><span>✳ &nbsp; MADE FOR THE CURIOUS</span></div>
+        </div>
+        <div class="home-intro">
+          <p>Art history isn’t a ladder. It’s a room full of doors.</p>
+          <a href="#movements" data-page="movements" class="text-link">Skip the quiz — browse all 18 movements <span aria-hidden="true">→</span></a>
+        </div>
+        <section class="home-note" aria-label="How this works">
+          <span class="note-star" aria-hidden="true">✳</span>
+          <div><p class="eyebrow">NO DATES TO MEMORIZE. NO WRONG WAY IN.</p><h2>Start with what you notice.</h2><p>Tell us what catches your eye, the moods you love, and how you like to learn. Get movement matches, artwork to look at, and an eight-week path made around you.</p></div>
+          <button class="button button-outline" data-start-quiz>Make my path <span aria-hidden="true">↗</span></button>
+        </section>
+      </section>
+
+      <section class="page movements-page" id="movements" hidden aria-labelledby="movements-title">
+        <div class="page-heading">
+          <p class="eyebrow">THE OPEN-DOOR COLLECTION · 18 MOVEMENTS</p>
+          <h1 id="movements-title">Wander through art history.</h1>
+          <p>Pick a movement that makes you curious. No quiz, timeline, or prior knowledge required.</p>
+          <div class="movement-tools">
+            <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="movement-search" type="search" placeholder="Find a movement or artist" autocomplete="off" /></label>
+            <span class="movement-count" id="movement-count" aria-live="polite"></span>
           </div>
         </div>
+        <div class="movement-grid browse-grid" id="browse-grid"></div>
+      </section>
 
-        <div class="hero-art" aria-label="An original abstract composition in warm colors" role="img">
-          <div class="art-note"><span>YOUR CURIOSITY</span><span>✳</span></div>
-          <div class="art-paper">
-            <div class="art-sun"></div>
-            <div class="art-arch"></div>
-            <div class="art-orbit"></div>
-            <div class="art-block"></div>
-            <div class="art-line"></div>
-            <div class="art-caption">a beginning<br />of your own</div>
+      <section class="page detail-page" id="movement-detail" hidden aria-labelledby="detail-title">
+        <div class="detail-back-row">
+          <button class="text-link" id="back-to-movements"><span aria-hidden="true">←</span> All movements</button>
+          <button class="text-link" data-start-quiz>Find my matches <span aria-hidden="true">↗</span></button>
+        </div>
+        <div id="detail-content"></div>
+      </section>
+
+      <section class="page quiz-view" id="quiz" hidden aria-labelledby="quiz-title">
+        <div class="quiz-wrap">
+          <div class="quiz-heading">
+            <button class="text-link" id="quiz-exit"><span aria-hidden="true">←</span> Back to the poster</button>
+            <p class="eyebrow">A LITTLE LOOK AROUND YOUR TASTE</p>
+            <h1 id="quiz-title">Let your eye lead.</h1>
+            <p>Eight quick choices. Go with your first instinct—there are no wrong answers.</p>
           </div>
-          <div class="art-sticker"><span>LOOK<br />CLOSER</span><span class="sticker-star">✳</span></div>
-          <span class="art-index">01 — ∞</span>
-        </div>
-        <div class="hero-side-note" aria-hidden="true">A PERSONAL TOUR THROUGH THE BIG, BEAUTIFUL STORY</div>
-      </section>
-
-      <section class="intro-strip" id="our-belief">
-        <p>There’s no <em>one right order</em> to discover art.</p>
-        <span class="strip-ornament" aria-hidden="true">✳</span>
-        <p>Start with what moves you. <em>Go from there.</em></p>
-      </section>
-
-      <section class="how-section" id="how-it-works">
-        <div class="section-heading">
-          <p class="eyebrow">YOUR NEXT RABBIT HOLE, FOUND</p>
-          <h2>Curiosity makes<br />a pretty good compass.</h2>
-        </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-number">01</span>
-            <span class="step-icon icon-spark" aria-hidden="true">✳</span>
-            <h3>Tell us what you love</h3>
-            <p>A few quick questions about the art, ideas, and ways of learning that draw you in.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-number">02</span>
-            <span class="step-icon icon-eye" aria-hidden="true">◉</span>
-            <h3>Meet your art matches</h3>
-            <p>Discover movements and artists connected by the things that caught your eye.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-number">03</span>
-            <span class="step-icon icon-route" aria-hidden="true">↗</span>
-            <h3>Follow your own path</h3>
-            <p>Get a gentle, beginner-friendly roadmap and handpicked places to keep exploring.</p>
-          </article>
+          <div class="quiz-progress">
+            <div class="progress-label"><span id="progress-step">01 / 08</span><span id="progress-percent">13%</span></div>
+            <div class="progress-track"><span id="progress-fill"></span></div>
+          </div>
+          <div id="question-content"></div>
+          <div class="quiz-controls">
+            <button class="text-link" id="back-button" type="button" disabled><span aria-hidden="true">←</span> Back</button>
+            <button class="button button-gold" id="next-button" type="button" disabled>Continue <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </section>
 
-      <section class="invitation">
-        <div class="invitation-art" aria-hidden="true"><span>✳</span><i></i><b></b></div>
-        <div>
-          <p class="eyebrow">NO POP QUIZZES. JUST THE FUN KIND.</p>
-          <h2>Your first stop is<br />just a few questions away.</h2>
+      <section class="page results-view" id="results" hidden aria-labelledby="results-title">
+        <div class="results-topline">
+          <button class="text-link" id="results-home"><span aria-hidden="true">←</span> Home</button>
+          <button class="text-link" id="retake-button">Retake the quiz <span aria-hidden="true">↻</span></button>
         </div>
-        <button class="button button-light" data-start-quiz>Let’s find your path <span aria-hidden="true">↗</span></button>
+        <div id="results-content"></div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="brand" href="#" aria-label="Find your palette home">
-        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span>find your palette</span>
-      </a>
+      <a class="brand" href="#home" data-page="home">Find Your Palette<span class="brand-star">✳</span></a>
       <p>Art history is a conversation. Come as you are.</p>
-      <span class="footer-spark" aria-hidden="true">✳</span>
+      <a href="#movements" data-page="movements">Browse the movements ↗</a>
     </footer>
-
-    <section class="quiz-view" id="quiz" aria-labelledby="quiz-title" hidden>
-      <div class="quiz-topbar">
-        <a class="brand" href="#" data-exit-quiz aria-label="Exit quiz and return home">
-          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span>find your palette</span>
-        </a>
-        <button class="text-button" data-exit-quiz>Back to home <span aria-hidden="true">×</span></button>
-      </div>
-      <div class="quiz-shell">
-        <div class="quiz-progress">
-          <div class="progress-label"><span id="progress-step">01 / 04</span><span id="progress-percent">25%</span></div>
-          <div class="progress-track"><span id="progress-fill"></span></div>
-        </div>
-        <div id="question-content"></div>
-        <div class="quiz-controls">
-          <button class="text-button" id="back-button" type="button" disabled><span aria-hidden="true">←</span> Back</button>
-          <button class="button button-dark" id="next-button" type="button" disabled>Continue <span aria-hidden="true">→</span></button>
-        </div>
-      </div>
-      <p class="quiz-aside">Take your time. There are no wrong answers.</p>
-    </section>
-
-    <section class="results-view" id="results" aria-labelledby="results-title" hidden>
-      <div class="results-topbar">
-        <a class="brand" href="#" data-exit-quiz aria-label="Return to home">
-          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span>find your palette</span>
-        </a>
-        <button class="text-button" id="retake-button" type="button">Retake the quiz <span aria-hidden="true">↻</span></button>
-      </div>
-      <div id="results-content"></div>
-      <footer class="results-footer">
-        <span>find your palette <span aria-hidden="true">✳</span></span>
-        <span>Keep following what you love.</span>
-      </footer>
-    </section>
   </body>
 </html>
