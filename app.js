@@ -2,8 +2,8 @@ const movements = [
   {
     id: "ancient-egypt", name: "Ancient Egyptian art", period: "c. 3000–30 BCE", region: "Nile Valley",
     summary: "Art made for daily life, devotion, and eternity, shaped by a visual language that stayed recognizable for thousands of years.",
-    artists: "Tomb painters of Thebes · Thutmose · Unknown makers",
-    work: "Bust of Nefertiti", artist: "Thutmose", file: "Nefertiti_berlin.jpg",
+    artists: "Tomb painters of Thebes · Workshop of Thutmose · Unknown makers",
+    work: "Bust of Nefertiti", artist: "Workshop of Thutmose", file: "Nefertiti_berlin.jpg", workType: "SCULPTURE",
     look: ["people", "patterns", "balanced"], mood: ["serene", "mysterious", "reflective"],
     story: ["myths", "power", "community"], material: ["stone", "tempera"], process: ["precise", "decorative"],
     learning: ["look", "read", "visit"], notice: "Look at the Nefertiti bust’s long neck, high crown, and eyes: one is inlaid while the other was left unfinished. Compare the smooth stone face with the detailed crown.",
@@ -15,19 +15,21 @@ const movements = [
     id: "ancient-greek", name: "Ancient Greek art", period: "c. 900–31 BCE", region: "Mediterranean",
     summary: "From painted pottery to monumental temples, Greek artists explored the human body, civic life, and stories of gods and heroes.",
     artists: "Exekias · Polykleitos · Unknown makers",
-    work: "The Discobolus (Discus Thrower)", artist: "Myron (Roman copy after a Greek original)", file: "Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+    work: "The Discobolus (Discus Thrower)", artist: "Myron (Roman copy after a Greek original)", file: "Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG", workType: "SCULPTURE",
+    imageCredit: "Photo: Livioandronico2013, CC BY-SA 4.0.",
     look: ["people", "balanced", "shapes"], mood: ["dramatic", "joyful", "reflective"],
     story: ["myths", "daily", "community"], material: ["stone", "tempera"], process: ["precise", "monumental"],
     learning: ["look", "read", "visit"], notice: "In the Discobolus, trace the arc from the athlete’s lowered hand through his shoulder to the raised arm. Notice how the twist makes a still marble figure feel ready to move.",
     materials: "Marble, bronze, terracotta, and painted pottery.",
     movementTip: "Across Greek art, compare how artists render the body and movement over time—from patterned pottery scenes to carefully balanced sculptures. Identify the subject before judging its idealized proportions.",
-    resource: { title: "Smarthistory · Ancient Greek art", url: "https://smarthistory.org/ancient-greek-art-an-introduction/", description: "A beginner-friendly overview of Greek pottery, temples, and sculpture, with images that show how artistic styles changed over time." }
+    resource: { title: "Smarthistory · Ancient Greek art", url: "https://smarthistory.org/greek_intro/", description: "A beginner-friendly overview of Greek pottery, temples, and sculpture, with images that show how artistic styles changed over time." }
   },
   {
     id: "roman", name: "Roman art", period: "c. 500 BCE–476 CE", region: "Roman Empire",
     summary: "Roman art borrowed widely and made it its own, from vivid domestic mosaics to portraits, public monuments, and ambitious architecture.",
     artists: "Roman mosaicists · Portrait sculptors · Unknown makers",
-    work: "Alexander Mosaic", artist: "Unknown Roman mosaicists", file: "Alexander_Mosaic.jpg",
+    work: "Alexander Mosaic", artist: "Unknown Roman mosaicists (after a Greek original)", file: "The_Alexander_Mosaic_depicting_the_Battle_of_Issus_between_Alexander_the_Great_&_Darius_III_of_Persia,_from_the_House_of_the_Faun_in_Pompeii,_Naples_Archaeological_Museum_.jpg", workType: "MOSAIC",
+    imageCredit: "Public domain image, CC0 1.0.",
     look: ["patterns", "people", "energetic"], mood: ["dramatic", "joyful", "reflective"],
     story: ["daily", "power", "community"], material: ["stone", "mixed"], process: ["precise", "layered"],
     learning: ["look", "read", "visit"], notice: "In the Alexander Mosaic, follow the spears and horses toward the two central faces. Then look for tiny tesserae that form reflected light, dust, and armor.",
@@ -39,19 +41,19 @@ const movements = [
     id: "byzantine", name: "Byzantine art", period: "c. 330–1453", region: "Eastern Mediterranean",
     summary: "Glowing mosaics and icons brought spiritual stories into richly decorated churches across the Byzantine world.",
     artists: "The mosaicists of Ravenna · Icon painters · Unknown makers",
-    work: "Empress Theodora and Her Attendants", artist: "Unknown mosaicists", file: "Empress_Theodora.jpg",
+    work: "Empress Theodora and Her Attendants", artist: "Unknown mosaicists", file: "Empress_Theodora.jpg", workType: "MOSAIC",
     look: ["patterns", "color", "balanced"], mood: ["serene", "mysterious", "reflective"],
     story: ["myths", "power", "community"], material: ["tempera", "mixed"], process: ["decorative", "precise"],
     learning: ["look", "read", "visit"], notice: "In Theodora’s San Vitale mosaic, compare the halo and purple robe with the attendants’ patterned hems. Follow the feet: the figures appear to stand on a narrow strip of ground.",
     materials: "Glass and gold tesserae, tempera, wood panels, and carved ivory.",
     movementTip: "Across Byzantine art, look for frontal figures, halos, gold grounds, and repeated gestures. Ask how an icon or mosaic guides worship and attention, not just how naturally it depicts a body.",
-    resource: { title: "The Met · Byzantine art and empire", url: "https://www.metmuseum.org/toah/hd/byru/hd_byru.htm", description: "The Met’s scholarly, illustrated overview links Byzantine art to the empire’s history, religious life, and decorative traditions." }
+    resource: { title: "The Met · Byzantine art and empire", url: "https://www.metmuseum.org/essays/byzantium-ca-330-1453", description: "The Met’s scholarly, illustrated overview links Byzantine art to the empire’s history, religious life, and decorative traditions." }
   },
   {
     id: "gothic", name: "Gothic art", period: "c. 1140–1500", region: "Europe",
     summary: "Pointed arches, jewel-like windows, and expressive figures transformed churches into spaces full of color and light.",
-    artists: "Abbot Suger · Master craftsmen · Unknown makers",
-    work: "Stained Glass Window, Chartres Cathedral", artist: "Unknown glassmakers", file: "Stained_glass_window,_Chartres_Cathedral,_France_(25846429952).jpg",
+    artists: "Abbot Suger (patron) · Master craftsmen · Unknown makers",
+    work: "Stained Glass Window, Chartres Cathedral", artist: "Unknown glassmakers", file: "Stained_glass_window,_Chartres_Cathedral,_France_(25846429952).jpg", workType: "STAINED GLASS",
     look: ["color", "patterns", "monumental"], mood: ["serene", "mysterious", "joyful"],
     story: ["myths", "community", "power"], material: ["mixed", "stone"], process: ["decorative", "monumental"],
     learning: ["look", "read", "visit"], notice: "Look for the lead lines that divide the Chartres glass into small colored panels. Find a red or blue scene, then notice how daylight changes its color and brightness.",
@@ -69,10 +71,10 @@ const movements = [
     learning: ["look", "read", "watch", "visit"], notice: "In Botticelli’s Birth of Venus, follow the curving shoreline and the windblown hair toward Venus. Compare the delicate outlines with the shallow, flattened space behind her.",
     materials: "Tempera and oil on wood, fresco, marble, and bronze.",
     movementTip: "Across Renaissance art, look for constructed depth, convincing bodies, and references to classical culture. Compare the artist’s perspective system with the story or person at its center.",
-    resource: { title: "Smarthistory · Renaissance art in Europe", url: "https://smarthistory.org/renaissance-art-in-europe/", description: "A richly illustrated guide to Renaissance artworks, artists, perspective, and the cultural ideas behind the period." }
+    resource: { title: "Smarthistory · Renaissance art in Europe", url: "https://smarthistory.org/period-culture-style/renaissance/", description: "A richly illustrated guide to Renaissance artworks, artists, perspective, and the cultural ideas behind the period." }
   },
   {
-    id: "baroque", name: "Baroque", period: "c. 1600–1750", region: "Europe and the Americas",
+    id: "baroque", name: "Baroque",     period: "c. 1600–1700", region: "Europe and the Americas",
     summary: "Bold movement, theatrical light, and intense feeling pull the viewer straight into the heart of a scene.",
     artists: "Artemisia Gentileschi · Caravaggio · Rembrandt van Rijn",
     work: "The Calling of Saint Matthew", artist: "Caravaggio", file: "Caravaggio_-_La_vocazione_di_San_Matteo.jpg",
@@ -81,19 +83,19 @@ const movements = [
     learning: ["look", "read", "watch", "visit"], notice: "In Caravaggio’s Calling of Saint Matthew, follow the diagonal beam from the upper-right window to Christ’s pointing hand. See which faces catch the light—and which stay in shadow.",
     materials: "Oil paint on canvas, with rich shadows and luminous highlights.",
     movementTip: "Across Baroque art, look for diagonals, theatrical light, and action that seems to continue beyond the frame. Notice how the composition directs your attention and stirs a response.",
-    resource: { title: "Smarthistory · Baroque art in Europe", url: "https://smarthistory.org/baroque-art-in-europe/", description: "A visual introduction to Baroque painting and sculpture, with close readings of dramatic composition, light, and movement." }
+    resource: { title: "Smarthistory · Baroque art in Europe", url: "https://smarthistory.org/a-beginners-guide-to-baroque-art/", description: "A visual introduction to Baroque painting and sculpture, with close readings of dramatic composition, light, and movement." }
   },
   {
-    id: "rococo", name: "Rococo", period: "c. 1720–1780", region: "Europe",
+    id: "rococo", name: "Rococo", period: "c. 1700–1775", region: "Europe",
     summary: "Elegant, playful scenes filled with pastel color, intricate ornament, and the pleasures of intimate social life.",
     artists: "Jean-Honoré Fragonard · Élisabeth Vigée Le Brun · François Boucher",
     work: "The Swing", artist: "Jean-Honoré Fragonard", file: "Fragonard,_The_Swing.jpg",
     look: ["color", "patterns", "energetic"], mood: ["playful", "joyful", "serene"],
     story: ["daily", "myths", "power"], material: ["oil"], process: ["decorative", "loose"],
-    learning: ["look", "read", "watch"], notice: "In Fragonard’s The Swing, find the pink shoe flying into the air, the hidden admirer below, and the statue at the right. Follow the swing’s arc through the garden foliage.",
+    learning: ["look", "read", "watch"], notice: "In Fragonard’s The Swing, find the pink shoe flying toward the Cupid statue on the left, the young admirer hidden in the rose bushes beneath it, and the older man in shadow at the right working the ropes. Follow the swing’s arc through the garden foliage.",
     materials: "Oil paint, pastel, decorative sculpture, and gilded interiors.",
     movementTip: "Across Rococo art, follow delicate curves, pale color, and ornamental surfaces. Consider who had access to the elegant leisure shown—and what the scene leaves outside its frame.",
-    resource: { title: "Smarthistory · Rococo", url: "https://smarthistory.org/rococo/", description: "An approachable overview of Rococo’s playful subjects and decorative style, with artworks and historical context to explore." }
+    resource: { title: "Smarthistory · Rococo", url: "https://smarthistory.org/period-culture-style/rococo/", description: "An approachable overview of Rococo’s playful subjects and decorative style, with artworks and historical context to explore." }
   },
   {
     id: "neoclassicism", name: "Neoclassicism", period: "c. 1760–1830", region: "Europe and the Americas",
@@ -105,7 +107,7 @@ const movements = [
     learning: ["look", "read", "watch", "visit"], notice: "In David’s Oath of the Horatii, trace the three arches above the groups. Compare the brothers’ straight, extended arms with the women’s curved, folded bodies.",
     materials: "Smooth oil paint, marble sculpture, and carefully controlled drawing.",
     movementTip: "Across Neoclassical art, notice clear outlines, balanced staging, and references to ancient Greece and Rome. Ask what civic or moral ideal the artist wants the viewer to admire.",
-    resource: { title: "Smarthistory · Neoclassicism", url: "https://smarthistory.org/neoclassicism/", description: "An illustrated introduction to Neoclassical painting and sculpture, including the movement’s classical references and political context." }
+    resource: { title: "Smarthistory · Neoclassicism", url: "https://smarthistory.org/period-culture-style/neoclassicism/", description: "An illustrated introduction to Neoclassical painting and sculpture, including the movement’s classical references and political context." }
   },
   {
     id: "romanticism", name: "Romanticism", period: "c. 1780–1850", region: "Europe and the Americas",
@@ -120,7 +122,7 @@ const movements = [
     resource: { title: "Tate · Romanticism", url: "https://www.tate.org.uk/art/art-terms/romanticism", description: "Tate’s art-term guide explains Romanticism’s focus on emotion, imagination, and the natural world, with British artists and examples." }
   },
   {
-    id: "realism", name: "Realism", period: "c. 1840–1880", region: "Europe",
+    id: "realism", name: "Realism", period: "c. 1830–1880", region: "Europe",
     summary: "Realist artists turned their attention to ordinary people and contemporary life, treating everyday subjects as worthy of art.",
     artists: "Gustave Courbet · Rosa Bonheur · Jean-François Millet",
     work: "The Gleaners", artist: "Jean-François Millet", file: "Jean-François_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
@@ -129,7 +131,7 @@ const movements = [
     learning: ["look", "read", "watch", "visit"], notice: "In Millet’s Gleaners, compare the three women bending to collect leftover grain with the distant harvest and full haystacks. Notice how their small gestures fill the foreground.",
     materials: "Oil paint on canvas, with grounded color and carefully observed detail.",
     movementTip: "Across Realist art, look at who is represented and how ordinary work or daily life is treated. Notice scale, direct observation, and details that make contemporary subjects feel significant.",
-    resource: { title: "Smarthistory · Realism", url: "https://smarthistory.org/realism/", description: "An illustrated, accessible introduction to Realist artists and their focus on contemporary people, labor, and everyday subjects." }
+    resource: { title: "Smarthistory · Realism", url: "https://smarthistory.org/period-culture-style/realism/", description: "An illustrated, accessible introduction to Realist artists and their focus on contemporary people, labor, and everyday subjects." }
   },
   {
     id: "impressionism", name: "Impressionism", period: "c. 1860s–1880s", region: "France",
@@ -159,13 +161,13 @@ const movements = [
     id: "art-nouveau", name: "Art Nouveau", period: "c. 1890–1910", region: "Europe and beyond",
     summary: "An international style brought art into daily life through flowing lines, botanical forms, architecture, and decorative design.",
     artists: "Alphonse Mucha · Aubrey Beardsley · Hector Guimard",
-    work: "The Arts", artist: "Alphonse Mucha", file: "Alfons_Mucha_-_The_Arts_(series),_1898.jpg",
+    work: "The Arts", artist: "Alphonse Mucha", file: "Alfons_Mucha_-_The_Arts_(series),_1898.jpg", workType: "PRINT",
     look: ["patterns", "color", "nature"], mood: ["playful", "serene", "joyful"],
     story: ["daily", "inner", "community"], material: ["mixed", "oil"], process: ["decorative", "layered"],
     learning: ["look", "read", "visit"], notice: "In Mucha’s Arts series, follow the flowing hair and plantlike frame around the central figure. Compare the flat decorative border with the softly shaded face and fabric.",
     materials: "Oil, gold leaf, printmaking, stained glass, and architectural metalwork.",
     movementTip: "Across Art Nouveau, trace plantlike curves through posters, buildings, and objects. Notice how the same visual language crosses the boundary between fine art, design, and everyday surroundings.",
-    resource: { title: "V&A · Art Nouveau: an introduction", url: "https://www.vam.ac.uk/articles/art-nouveau-an-introduction", description: "The V&A’s illustrated overview shows how Art Nouveau shaped graphic design, interiors, architecture, and decorative arts." }
+    resource: { title: "V&A · Art Nouveau: an international style", url: "https://www.vam.ac.uk/articles/art-nouveau-an-international-style", description: "The V&A’s illustrated overview shows how Art Nouveau shaped graphic design, interiors, architecture, and decorative arts." }
   },
   {
     id: "fauvism", name: "Fauvism", period: "c. 1905–1910", region: "France",
@@ -180,7 +182,7 @@ const movements = [
     resource: { title: "MoMA · Fauvism", url: "https://www.moma.org/collection/terms/28", description: "MoMA’s art term introduces Fauvism through its bold color, expressive brushwork, and key artists in the museum’s collection." }
   },
   {
-    id: "cubism", name: "Cubism", period: "c. 1907–1914", region: "France and Spain",
+    id: "cubism", name: "Cubism", period: "c. 1907–1920s", region: "France and Spain",
     summary: "Cubist artists broke subjects into geometric forms and showed several viewpoints at once, asking what a picture can hold.",
     artists: "Georges Braque · Juan Gris · Pablo Picasso",
     work: "Still Life with Guitar, Book, and Newspaper", artist: "Juan Gris", file: "Stilleben_mit_Gitarre,_Buch_und_Zeitung_-_Juan_Gris_(Kunstmuseum_Basel).jpg",
@@ -194,12 +196,12 @@ const movements = [
   {
     id: "expressionism", name: "Expressionism", period: "c. 1905–1930", region: "Northern Europe",
     summary: "Artists bent color, shape, and perspective to make inner feelings visible rather than simply copying the world.",
-    artists: "Ernst Ludwig Kirchner · Käthe Kollwitz · Edvard Munch",
-    work: "The Scream", artist: "Edvard Munch", file: "Edvard-Munch-The-Scream.jpg",
+    artists: "Ernst Ludwig Kirchner · Käthe Kollwitz · Edvard Munch (proto-Expressionist)",
+    work: "Street, Berlin", artist: "Ernst Ludwig Kirchner", file: "Kirchner_1913_Street,_Berlin.jpg",
     look: ["color", "bold", "energetic"], mood: ["dramatic", "mysterious", "reflective"],
-    story: ["inner", "daily", "community"], material: ["oil", "print"], process: ["loose", "experimental"],
-    learning: ["look", "read", "watch", "listen"], notice: "In Munch’s The Scream, follow the bridge’s diagonal rail toward the distant figures. Compare the figure’s curved outline with the rippling sky and fjord behind it.",
-    materials: "Oil and tempera paint, woodcuts, lithography, and expressive drawing.",
+    story: ["inner", "daily", "community"], material: ["oil"], process: ["loose", "experimental"],
+    learning: ["look", "read", "watch", "listen"], notice: "In Kirchner’s Street, Berlin, follow the two sharply dressed women through the crowded street. Compare their angular faces and vivid clothing with the tilted pavement and compressed space.",
+    materials: "Oil paint on canvas, with angular forms and vivid, non-naturalistic color.",
     movementTip: "Across Expressionism, look for distorted forms, non-naturalistic color, and visible marks that intensify a feeling. Ask what emotional response the artist puts ahead of realistic description.",
     resource: { title: "Tate · Expressionism", url: "https://www.tate.org.uk/art/art-terms/e/expressionism", description: "Tate’s art-term guide explains Expressionism’s emotional color, distortion, and brushwork, with artists and examples." }
   },
@@ -209,9 +211,9 @@ const movements = [
     artists: "Gustave Moreau · Odilon Redon · Fernand Khnopff",
     work: "The Cyclops", artist: "Odilon Redon", file: "Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
     look: ["dreamlike", "shapes", "color"], mood: ["mysterious", "playful", "reflective"],
-    story: ["dreams", "inner", "myths"], material: ["oil", "mixed"], process: ["precise", "experimental"],
+    story: ["dreams", "inner", "myths"], material: ["oil", "print"], process: ["precise", "experimental"],
     learning: ["look", "read", "watch", "listen"], notice: "In Redon’s The Cyclops, locate the single oversized eye above the rocky ridge and the tiny sleeping figure below. Compare the creature’s scale with the small landscape.",
-    materials: "Oil paint, collage, photography, film, and unexpected combinations.",
+    materials: "Oil paint, pastel, drawing, and printmaking; Symbolist artists used a range of media.",
     movementTip: "Across Symbolism, identify recurring objects, myths, and dreamlike scenes as clues to inner ideas. Rather than solving a single puzzle, notice how images suggest emotion or mystery.",
     resource: { title: "Tate · Symbolism", url: "https://www.tate.org.uk/art/art-terms/s/symbolism", description: "A concise art-term entry introduces Symbolism’s use of images and symbols to suggest ideas beyond literal appearances." }
   },
@@ -365,6 +367,7 @@ function filePageUrl(file) {
 
 function setArtworkFallback(image) {
   image.onerror = null;
+  image.closest(".detail-artwork")?.querySelector(".image-credit")?.remove();
   const movement = movements.find((item) => item.id === image.dataset.artworkId) || movements.find((item) => item.id === "impressionism");
   image.src = artworkIllustration(movement);
   image.classList.add("image-fallback");
@@ -415,13 +418,13 @@ function showMovement(id) {
         <h1 id="detail-title">${movement.name}</h1>
         <p class="detail-summary">${movement.summary}</p>
         <div class="detail-fact"><span>ARTISTS TO MEET</span><p>${movement.artists}</p></div>
-        <div class="detail-fact"><span>IN THIS PAINTING · ${movement.work}</span><p>${movement.notice}</p></div>
+        <div class="detail-fact"><span>IN THIS ${movement.workType || "PAINTING"} · ${movement.work}</span><p>${movement.notice}</p></div>
         <div class="detail-fact"><span>ACROSS THE MOVEMENT</span><p>${movement.movementTip}</p></div>
         <div class="detail-fact"><span>MATERIALS & MAKING</span><p>${movement.materials}</p></div>
       </div>
       <figure class="detail-artwork">
         <img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 1500)}" alt="${movement.work}, by ${movement.artist}" onerror="setArtworkFallback(this)" />
-        <figcaption><strong>${movement.work}</strong><span>${movement.artist}</span><a href="${filePageUrl(movement.file)}" target="_blank" rel="noopener noreferrer">Image source & details ↗</a></figcaption>
+        <figcaption><strong>${movement.work}</strong><span>${movement.artist}</span>${movement.imageCredit ? `<small class="image-credit">${movement.imageCredit}</small>` : ""}<a href="${filePageUrl(movement.file)}" target="_blank" rel="noopener noreferrer">Image source & details ↗</a></figcaption>
       </figure>
     </article>
     <section class="detail-resources" aria-labelledby="detail-resources-title">
