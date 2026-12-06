@@ -374,7 +374,7 @@ function setArtworkFallback(image) {
 function showPage(id) {
   pageSections.forEach((section) => { section.hidden = section.id !== id; });
   document.body.dataset.page = id;
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 function showHome() {
@@ -474,8 +474,13 @@ function renderQuestion() {
         </button>
       `).join("")}
     </div>`;
+  let answerScrollY = window.scrollY;
   questionContent.querySelectorAll("[data-answer]").forEach((button) => {
+    button.addEventListener("pointerdown", () => {
+      answerScrollY = window.scrollY;
+    });
     button.addEventListener("click", () => {
+      const scrollY = answerScrollY;
       const selected = answers[currentQuestion] || [];
       const value = button.dataset.answer;
       if (value === "open") {
@@ -490,6 +495,7 @@ function renderQuestion() {
         choice.setAttribute("aria-pressed", String(answers[currentQuestion].includes(choice.dataset.answer)));
       });
       nextButton.disabled = answers[currentQuestion].length === 0;
+      requestAnimationFrame(() => window.scrollTo({ top: scrollY, behavior: "instant" }));
     });
   });
 }
