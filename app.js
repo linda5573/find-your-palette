@@ -29,13 +29,13 @@ const movements = [
     summary: "Roman art borrowed widely and made it its own, from vivid domestic mosaics to portraits, public monuments, and ambitious architecture.",
     artists: "Roman mosaicists · Portrait sculptors · Unknown makers",
     work: "Alexander Mosaic", artist: "Unknown Roman mosaicists (after a Greek original)", file: "The_Alexander_Mosaic_depicting_the_Battle_of_Issus_between_Alexander_the_Great_&_Darius_III_of_Persia,_from_the_House_of_the_Faun_in_Pompeii,_Naples_Archaeological_Museum_.jpg", workType: "MOSAIC",
-    imageCredit: "Public domain image, CC0 1.0.",
+    imageCredit: "Photo: Hibernian, CC0 1.0.",
     look: ["patterns", "people", "energetic"], mood: ["dramatic", "joyful", "reflective"],
     story: ["daily", "power", "community"], material: ["stone", "mixed"], process: ["precise", "layered"],
     learning: ["look", "read", "visit"], notice: "In the Alexander Mosaic, follow the spears and horses toward the two central faces. Then look for tiny tesserae that form reflected light, dust, and armor.",
     materials: "Stone and glass mosaic, marble, fresco, and bronze.",
     movementTip: "Across Roman art, notice how images worked in public and private life: compare lifelike portraits and domestic mosaics with monuments built to communicate civic power.",
-    resource: { title: "Smarthistory · Ancient Roman art", url: "https://smarthistory.org/roman-art-an-introduction/", description: "An illustrated introduction to Roman portraiture, architecture, mosaics, and the ways art shaped everyday and public life." }
+    resource: { title: "Smarthistory · Ancient Roman art", url: "https://smarthistory.org/introduction-to-ancient-roman-art/", description: "An illustrated introduction to Roman portraiture, architecture, mosaics, and the ways art shaped everyday and public life." }
   },
   {
     id: "byzantine", name: "Byzantine art", period: "c. 330–1453", region: "Eastern Mediterranean",
@@ -179,7 +179,7 @@ const movements = [
     learning: ["look", "watch", "hands-on"], notice: "In Matisse’s Woman with a Hat, look for the green stripe down the face and the patches of pink, orange, and blue. Notice how the brush marks stay visible instead of blending into natural skin tones.",
     materials: "Oil paint in bold, unmixed color and expressive brushwork.",
     movementTip: "Across Fauvism, look for colors that describe emotion rather than natural appearance, and brushstrokes left visible. Compare portraits or landscapes with what your eye expects those colors to be.",
-    resource: { title: "MoMA · Fauvism", url: "https://www.moma.org/collection/terms/28", description: "MoMA’s art term introduces Fauvism through its bold color, expressive brushwork, and key artists in the museum’s collection." }
+    resource: { title: "MoMA · Fauvism", url: "https://www.moma.org/collection/terms/fauvism", description: "MoMA’s art term introduces Fauvism through its bold color, expressive brushwork, and key artists in the museum’s collection." }
   },
   {
     id: "cubism", name: "Cubism", period: "c. 1907–1920s", region: "France and Spain",
@@ -368,6 +368,7 @@ function filePageUrl(file) {
 function setArtworkFallback(image) {
   image.onerror = null;
   image.closest(".detail-artwork")?.querySelector(".image-credit")?.remove();
+  image.closest(".card-image")?.querySelector(".image-credit-badge")?.remove();
   const movement = movements.find((item) => item.id === image.dataset.artworkId) || movements.find((item) => item.id === "impressionism");
   image.src = artworkIllustration(movement);
   image.classList.add("image-fallback");
@@ -395,6 +396,7 @@ function renderBrowse() {
     <button class="movement-card browse-card" type="button" data-movement="${movement.id}" aria-label="Learn about ${movement.name}">
       <span class="card-image">
         <img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 700)}" alt="${movement.work}, by ${movement.artist}" loading="${index < 6 ? "eager" : "lazy"}" onerror="setArtworkFallback(this)" />
+        ${movement.imageCredit ? `<span class="image-credit-badge">${movement.imageCredit}</span>` : ""}
         <span class="card-number">${String(movements.indexOf(movement) + 1).padStart(2, "0")}</span>
       </span>
       <span class="movement-period">${movement.period} <span>${movement.region}</span></span>
@@ -563,7 +565,7 @@ function createResults() {
       <div class="results-section-heading"><div><p class="eyebrow">THREE DOORS TO OPEN</p><h2>Your movement matches</h2></div><a class="text-link" href="#movements" data-page="movements">Browse all 18 ↗</a></div>
       <div class="movement-grid result-matches">${matches.map((movement) => `
         <button class="movement-card browse-card" type="button" data-result-movement="${movement.id}">
-          <span class="card-image"><img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 700)}" alt="${movement.work}, by ${movement.artist}" loading="lazy" onerror="setArtworkFallback(this)" /></span>
+          <span class="card-image"><img data-artwork-id="${movement.id}" src="${artworkUrl(movement.file, 700)}" alt="${movement.work}, by ${movement.artist}" loading="lazy" onerror="setArtworkFallback(this)" />${movement.imageCredit ? `<span class="image-credit-badge">${movement.imageCredit}</span>` : ""}</span>
           <span class="movement-period">${movement.period} <span>${movement.region}</span></span>
           <span class="movement-card-title">${movement.name}</span>
           <span class="movement-card-caption">${movement.summary}</span>
