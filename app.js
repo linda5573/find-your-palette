@@ -9,7 +9,7 @@ const movements = [
     learning: ["look", "read", "visit"], notice: "Look at the Nefertiti bust’s long neck, high crown, and eyes: one is inlaid while the other was left unfinished. Compare the smooth stone face with the detailed crown.",
     materials: "Painted limestone, carved stone, gold, and precious inlays.",
     movementTip: "Across Egyptian art, look for a consistent visual code: profile heads and legs beside front-facing eyes and shoulders, with a figure’s size often signaling status rather than distance.",
-    resource: { title: "Khan Academy · Ancient Egypt", url: "https://www.khanacademy.org/humanities/ancient-art-civilizations/ancient-near-east1/ancient-egypt-art/a/ancient-egypt-an-introduction", description: "A clear introduction to Egyptian art, beliefs, tombs, and the visual conventions that help explain why figures look the way they do." }
+    resource: { title: "Smarthistory · Ancient Egyptian art", url: "https://smarthistory.org/ancient-egyptian-art/", description: "An illustrated overview of Egyptian sculpture, relief, and painting, with clear explanations of how artworks served religious and funerary purposes." }
   },
   {
     id: "ancient-greek", name: "Ancient Greek art", period: "c. 900–31 BCE", region: "Mediterranean",
@@ -149,7 +149,8 @@ const movements = [
     id: "post-impressionism", name: "Post-Impressionism", period: "c. 1886–1905", region: "Europe",
     summary: "Artists took Impressionist color and freedom in more personal directions, using structure, symbolism, and feeling in new ways.",
     artists: "Paul Cézanne · Vincent van Gogh · Georges Seurat",
-    work: "The Starry Night", artist: "Vincent van Gogh", file: "Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    work: "The Starry Night", artist: "Vincent van Gogh", file: "Vincent van Gogh, The Starry Night (1889), MoMA.jpg",
+    imageCredit: "Photo: Brad Hostetler, CC BY 2.0.",
     look: ["color", "shapes", "energetic"], mood: ["reflective", "dramatic", "mysterious"],
     story: ["nature", "inner", "daily"], material: ["oil"], process: ["loose", "layered"],
     learning: ["look", "read", "watch"], notice: "In Van Gogh’s Starry Night, follow the bright spiral bands across the sky and compare them with the dark, vertical cypress. Find the tiny yellow windows in the village below.",
@@ -315,7 +316,7 @@ const questions = [
 
 const resources = [
   { title: "Smarthistory", type: "Museum-quality essays", description: "Accessible introductions and close-looking guides made by art historians.", url: "https://smarthistory.org/", formats: ["look", "read", "guided", "compare"] },
-  { title: "Khan Academy: Art History", type: "Videos & guided lessons", description: "Free video lessons that connect artworks to the people and ideas around them.", url: "https://www.khanacademy.org/humanities/art-history", formats: ["watch", "guided", "bite-size"] },
+  { title: "National Gallery of Art · Educational Resources", type: "Videos & guided activities", description: "Explore artist videos, visual guides, and short activities about artworks, art materials, and movements.", url: "https://www.nga.gov/educational-resources", formats: ["watch", "guided", "bite-size"] },
   { title: "The Met: Heilbrunn Timeline", type: "Explore a collection", description: "An illustrated, global guide to art through time and place.", url: "https://www.metmuseum.org/toah/", formats: ["look", "read", "compare", "solo"] },
   { title: "The Getty: Art & Ideas", type: "Listen & discover", description: "Museum stories and perspectives for curious listeners and visitors.", url: "https://www.getty.edu/art/", formats: ["listen", "visit", "solo"] },
 ];
