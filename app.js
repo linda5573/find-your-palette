@@ -149,7 +149,7 @@ const movements = [
     id: "post-impressionism", name: "Post-Impressionism", period: "c. 1886–1905", region: "Europe",
     summary: "Artists took Impressionist color and freedom in more personal directions, using structure, symbolism, and feeling in new ways.",
     artists: "Paul Cézanne · Vincent van Gogh · Georges Seurat",
-    work: "The Starry Night", artist: "Vincent van Gogh", file: "Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    work: "The Starry Night", artist: "Vincent van Gogh", file: "VanGogh-starry night.jpg",
     look: ["color", "shapes", "energetic"], mood: ["reflective", "dramatic", "mysterious"],
     story: ["nature", "inner", "daily"], material: ["oil"], process: ["loose", "layered"],
     learning: ["look", "read", "watch"], notice: "In Van Gogh’s Starry Night, follow the bright spiral bands across the sky and compare them with the dark, vertical cypress. Find the tiny yellow windows in the village below.",
